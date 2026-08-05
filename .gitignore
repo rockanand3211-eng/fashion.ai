@@ -23,3 +23,18 @@ dist/
 *.njsproj
 *.sln
 *.sw?
+
+# Claude Code local config — not app code
+/.claude/
+
+# Personal/test images and scratch files used during manual testing,
+# not part of the app itself (the real app asset is frontend/public/klosetLogo.jpg)
+/HACKATHON_MSME.pdf
+/full body image.jpg
+/klosetLogo.jpg
+/woman-body-shape-fulllength-standing-260nw-2296271431.webp
+
+# Stale local test-upload artifacts (legacy analyzeRoutes.js silhouette
+# feature writes here directly, self-creating the directory if missing;
+# the wardrobe/closet pipeline uses Cloudinary and never touches this dir)
+backend/uploads/
