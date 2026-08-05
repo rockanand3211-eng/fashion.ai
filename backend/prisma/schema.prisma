@@ -1,0 +1,143 @@
+// Prisma schema for the Postgres/Supabase-backed wardrobe & stylist pipelines.
+// This runs alongside the existing MongoDB/Mongoose models (Product) — it does
+// not replace them.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Garment role — doubles as ClothingItem.category and PartnerProduct.category.
+enum ClothingCategory {
+  Top
+  Bottom
+  Footwear
+  Outerwear
+  Accessory
+}
+
+model User {
+  id            String          @id @default(uuid())
+  email         String          @unique
+  displayName   String?         @map("display_name")
+  createdAt     DateTime        @default(now()) @map("created_at")
+  updatedAt     DateTime        @updatedAt @map("updated_at")
+  clothingItems ClothingItem[]
+  outfitHistory OutfitHistory[]
+  profile       UserProfile?
+
+  @@map("users")
+}
+
+// Silhouette/color styling profile extracted from a user's full-body photo
+// via the AI provider's vision model. bodySilhouette/skinUndertone are plain
+// strings (not a Prisma enum) — the Vision prompt's literal JSON schema is
+// the actual contract, enforced by Zod at the application layer, so the
+// allowed values can evolve without a migration.
+model UserProfile {
+  id             String   @id @default(uuid())
+  userId         String   @unique @map("user_id")
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bodySilhouette String   @map("body_silhouette")
+  skinUndertone  String   @map("skin_undertone")
+  // Free-text location (e.g. "Mumbai, India") used for climate-aware styling.
+  location       String?
+  colorPalette   String[] @map("color_palette")
+  // Full Vision API JSON response, including silhouetteNotes/fitRecommendations.
+  rawVisionData  Json     @map("raw_vision_data")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  @@map("user_profiles")
+}
+
+model ClothingItem {
+  id             String           @id @default(uuid())
+  userId         String           @map("user_id")
+  user           User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name           String
+  category       ClothingCategory
+  subCategory    String           @map("sub_category")
+  // e.g. Oversized, Slim, Boxy, Tailored, A-Line — plain string for the same
+  // reason as UserProfile.bodySilhouette above.
+  silhouette     String
+  dominantColors String[]         @map("dominant_colors")
+  // 1 (very casual) - 10 (black tie formal)
+  formalityScore Int              @map("formality_score")
+  // 1 (lightest) - 5 (warmest)
+  warmthRating   Int              @map("warmth_rating")
+  usageCount     Int              @default(0) @map("usage_count")
+  lastWornAt     DateTime?        @map("last_worn_at")
+  isLaundry      Boolean          @default(false) @map("is_laundry")
+  imageUrl       String           @map("image_url")
+  createdAt      DateTime         @default(now()) @map("created_at")
+  updatedAt      DateTime         @updatedAt @map("updated_at")
+
+  outfitHistoryAsTop       OutfitHistory[] @relation("OutfitHistoryTop")
+  outfitHistoryAsBottom    OutfitHistory[] @relation("OutfitHistoryBottom")
+  outfitHistoryAsOuterwear OutfitHistory[] @relation("OutfitHistoryOuterwear")
+  outfitHistoryAsFootwear  OutfitHistory[] @relation("OutfitHistoryFootwear")
+
+  @@index([userId, category])
+  @@index([userId, isLaundry])
+  @@index([warmthRating])
+  @@map("clothing_items")
+}
+
+// B2B partner inventory catalog — candidate items for the "missing piece"
+// gap-fill recommendation. Not owned by any user.
+model PartnerProduct {
+  id             String           @id @default(uuid())
+  partnerName    String           @map("partner_name")
+  name           String
+  category       ClothingCategory
+  subCategory    String           @map("sub_category")
+  color          String[]
+  formalityScore Int              @map("formality_score")
+  warmthRating   Int              @map("warmth_rating")
+  imageUrl       String           @map("image_url")
+  price          Float
+  createdAt      DateTime         @default(now()) @map("created_at")
+
+  @@index([category])
+  @@map("partner_products")
+}
+
+// A generated-and-persisted outfit event: one row per outfit the styling
+// pipeline produced for a user, later optionally rated after being worn.
+// Required slots (top/bottom/footwear) use onDelete: Restrict to preserve
+// history integrity — a ClothingItem can't be hard-deleted out from under a
+// history record referencing it. Outerwear is optional (SetNull is valid
+// since the column itself is nullable).
+model OutfitHistory {
+  id     String @id @default(uuid())
+  userId String @map("user_id")
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  topId String       @map("top_id")
+  top   ClothingItem @relation("OutfitHistoryTop", fields: [topId], references: [id], onDelete: Restrict)
+
+  bottomId String       @map("bottom_id")
+  bottom   ClothingItem @relation("OutfitHistoryBottom", fields: [bottomId], references: [id], onDelete: Restrict)
+
+  outerwearId String?       @map("outerwear_id")
+  outerwear   ClothingItem? @relation("OutfitHistoryOuterwear", fields: [outerwearId], references: [id], onDelete: SetNull)
+
+  footwearId String       @map("footwear_id")
+  footwear   ClothingItem @relation("OutfitHistoryFootwear", fields: [footwearId], references: [id], onDelete: Restrict)
+
+  // Set by the user after actually wearing the outfit; null until rated.
+  rating           Int?
+  wornDate         DateTime @default(now()) @map("worn_date")
+  weatherCondition String   @map("weather_condition")
+  stylingRationale String   @map("styling_rationale")
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  @@index([userId])
+  @@map("outfit_history")
+}

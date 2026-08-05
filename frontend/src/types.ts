@@ -7,10 +7,10 @@ export type AppView =
   | 'my-closet'
   | 'notification'
   | 'wishlist'
-  | 'ai-stylist'
   | 'wallet'
   | 'thriftbag'
   | 'rewards'
+  | 'cart'
 
 /** @deprecated Use AppView — kept for gradual migration */
 export type LuxuryNavRoute = AppView
@@ -131,4 +131,40 @@ export interface CatalogProduct {
   price: number
   imageUrl: string
   category?: string
+}
+
+/** Mirrors backend/prisma/schema.prisma's ClothingItem — the shape returned
+ * by POST /api/clothing and POST /api/v1/closet/upload-categorize. */
+export interface ClothingItem {
+  id: string
+  userId: string
+  name: string
+  category: 'Top' | 'Bottom' | 'Footwear' | 'Outerwear' | 'Accessory'
+  subCategory: string
+  silhouette: string
+  dominantColors: string[]
+  formalityScore: number
+  warmthRating: number
+  usageCount: number
+  lastWornAt: string | null
+  isLaundry: boolean
+  imageUrl: string
+  createdAt: string
+  updatedAt: string
+}
+
+/** The closet grid (MyClosetView) renders this mock-data shape today — see
+ * initialClosetItems in MyClosetView.tsx. Real ClothingItems get adapted
+ * into it via mapClothingItemToClosetCard (src/api/clothing.ts) since the
+ * backend has no equivalent of price/description/utilizationScore for a
+ * personally-owned item. */
+export interface ClosetCardItem {
+  id: string
+  title: string
+  category: string
+  description: string
+  price: string
+  img: string
+  utilizationScore: number
+  daysIdle: string
 }

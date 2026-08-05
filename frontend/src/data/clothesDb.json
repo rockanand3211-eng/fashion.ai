@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "name": "Cream Pleated Linen Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Cream",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 2,
+    "name": "Classic Navy Oxford Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Oxford Cotton Shirt",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 3,
+    "name": "Olive Utility Overshirt",
+    "category": "SHIRTS",
+    "sub_category": "Overshirt",
+    "color": "Olive",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 4,
+    "name": "White Crisp Poplin Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Poplin Shirt",
+    "color": "White",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 5,
+    "name": "Pastel Blue Linen Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Pastel Blue",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 6,
+    "name": "Beige Tailored Linen Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Beige",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 7,
+    "name": "Stone Cotton Overshirt",
+    "category": "SHIRTS",
+    "sub_category": "Overshirt",
+    "color": "Stone",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 8,
+    "name": "Pastel Pink Poplin Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Poplin Shirt",
+    "color": "Pastel Pink",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 9,
+    "name": "Sand Oxford Cotton Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Oxford Cotton Shirt",
+    "color": "Sand",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 10,
+    "name": "Khaki Linen Overshirt",
+    "category": "SHIRTS",
+    "sub_category": "Overshirt",
+    "color": "Khaki",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 11,
+    "name": "Ivory Poplin Button-Down",
+    "category": "SHIRTS",
+    "sub_category": "Poplin Shirt",
+    "color": "Ivory",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 12,
+    "name": "Pastel Green Linen Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Pastel Green",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 13,
+    "name": "Dusty Blue Oxford Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Oxford Cotton Shirt",
+    "color": "Dusty Blue",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 14,
+    "name": "Off-White Tailored Linen Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Off-White",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 15,
+    "name": "Olive Drab Cotton Overshirt",
+    "category": "SHIRTS",
+    "sub_category": "Overshirt",
+    "color": "Olive",
+    "suitable_body_types": ["broad_shoulder"]
+  },
+  {
+    "id": 16,
+    "name": "Navy Blue Poplin Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Poplin Shirt",
+    "color": "Navy",
+    "suitable_body_types": ["lean"]
+  },
+  {
+    "id": 17,
+    "name": "Creamy Beige Linen Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Beige",
+    "suitable_body_types": ["rectangle"]
+  },
+  {
+    "id": 18,
+    "name": "Stone Grey Oxford Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Oxford Cotton Shirt",
+    "color": "Stone",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 19,
+    "name": "Sage Green Overshirt",
+    "category": "SHIRTS",
+    "sub_category": "Overshirt",
+    "color": "Pastel Green",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 20,
+    "name": "White Linen Band Collar Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "White",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 21,
+    "name": "Pastel Yellow Poplin Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Poplin Shirt",
+    "color": "Pastel Yellow",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 22,
+    "name": "Tan Linen Beach Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Linen Shirt",
+    "color": "Tan",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 23,
+    "name": "Navy Linen Overshirt",
+    "category": "SHIRTS",
+    "sub_category": "Overshirt",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 24,
+    "name": "Sky Blue Oxford Cotton Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Oxford Cotton Shirt",
+    "color": "Pastel Blue",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 25,
+    "name": "Pearl White Poplin Shirt",
+    "category": "SHIRTS",
+    "sub_category": "Poplin Shirt",
+    "color": "White",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 26,
+    "name": "Beige Pleated Chinos",
+    "category": "PANTS",
+    "sub_category": "Pleated Chinos",
+    "color": "Beige",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 27,
+    "name": "Navy Tailored Trousers",
+    "category": "PANTS",
+    "sub_category": "Tailored Trousers",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 28,
+    "name": "Off-White Linen Trousers",
+    "category": "PANTS",
+    "sub_category": "Linen Trousers",
+    "color": "Off-White",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 29,
+    "name": "Brown Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Brown",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 30,
+    "name": "Stone Pleated Chinos",
+    "category": "PANTS",
+    "sub_category": "Pleated Chinos",
+    "color": "Stone",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 31,
+    "name": "Cream Tailored Trousers",
+    "category": "PANTS",
+    "sub_category": "Tailored Trousers",
+    "color": "Cream",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 32,
+    "name": "Olive Linen Trousers",
+    "category": "PANTS",
+    "sub_category": "Linen Trousers",
+    "color": "Olive",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 33,
+    "name": "Taupe Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Taupe",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 34,
+    "name": "Charcoal Pleated Chinos",
+    "category": "PANTS",
+    "sub_category": "Pleated Chinos",
+    "color": "Charcoal",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 35,
+    "name": "Sand Tailored Trousers",
+    "category": "PANTS",
+    "sub_category": "Tailored Trousers",
+    "color": "Sand",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 36,
+    "name": "Beige Linen Trousers",
+    "category": "PANTS",
+    "sub_category": "Linen Trousers",
+    "color": "Beige",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 37,
+    "name": "Tan Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Tan",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 38,
+    "name": "Off-White Pleated Chinos",
+    "category": "PANTS",
+    "sub_category": "Pleated Chinos",
+    "color": "Off-White",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 39,
+    "name": "Navy Linen Trousers",
+    "category": "PANTS",
+    "sub_category": "Linen Trousers",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 40,
+    "name": "Stone Tailored Trousers",
+    "category": "PANTS",
+    "sub_category": "Tailored Trousers",
+    "color": "Stone",
+    "suitable_body_types": ["broad_shoulder"]
+  },
+  {
+    "id": 41,
+    "name": "Chocolate Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Brown",
+    "suitable_body_types": ["lean"]
+  },
+  {
+    "id": 42,
+    "name": "Khaki Pleated Chinos",
+    "category": "PANTS",
+    "sub_category": "Pleated Chinos",
+    "color": "Khaki",
+    "suitable_body_types": ["rectangle"]
+  },
+  {
+    "id": 43,
+    "name": "Cream Linen Trousers",
+    "category": "PANTS",
+    "sub_category": "Linen Trousers",
+    "color": "Cream",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 44,
+    "name": "Olive Tailored Trousers",
+    "category": "PANTS",
+    "sub_category": "Tailored Trousers",
+    "color": "Olive",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 45,
+    "name": "Sand Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Sand",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 46,
+    "name": "Taupe Pleated Chinos",
+    "category": "PANTS",
+    "sub_category": "Pleated Chinos",
+    "color": "Taupe",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 47,
+    "name": "Navy Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 48,
+    "name": "Stone Linen Trousers",
+    "category": "PANTS",
+    "sub_category": "Linen Trousers",
+    "color": "Stone",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 49,
+    "name": "Charcoal Tailored Trousers",
+    "category": "PANTS",
+    "sub_category": "Tailored Trousers",
+    "color": "Charcoal",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 50,
+    "name": "Off-White Straight-fit Cords",
+    "category": "PANTS",
+    "sub_category": "Straight-fit Cords",
+    "color": "Off-White",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 51,
+    "name": "Dark Brown Suede Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 52,
+    "name": "Tan Leather Boat Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Leather Boat Shoes",
+    "color": "Tan",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 53,
+    "name": "Navy Suede Driving Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Driving Shoes",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 54,
+    "name": "Minimalist White Leather Sneakers",
+    "category": "FOOTWEAR",
+    "sub_category": "Minimalist White Leather Sneakers",
+    "color": "White",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 55,
+    "name": "Chocolate Suede Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 56,
+    "name": "Brown Leather Boat Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Leather Boat Shoes",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 57,
+    "name": "Beige Suede Driving Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Driving Shoes",
+    "color": "Beige",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 58,
+    "name": "Cream Leather Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Beige",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 59,
+    "name": "Navy Leather Boat Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Leather Boat Shoes",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 60,
+    "name": "Dark Brown Driving Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Driving Shoes",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 61,
+    "name": "Minimalist Off-White Sneakers",
+    "category": "FOOTWEAR",
+    "sub_category": "Minimalist White Leather Sneakers",
+    "color": "White",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 62,
+    "name": "Tan Suede Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Tan",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 63,
+    "name": "Chocolate Leather Boat Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Leather Boat Shoes",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 64,
+    "name": "Sand Suede Driving Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Driving Shoes",
+    "color": "Beige",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 65,
+    "name": "Minimalist Beige Leather Sneakers",
+    "category": "FOOTWEAR",
+    "sub_category": "Minimalist White Leather Sneakers",
+    "color": "Beige",
+    "suitable_body_types": ["broad_shoulder"]
+  },
+  {
+    "id": 66,
+    "name": "Black Suede Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Black",
+    "suitable_body_types": ["lean"]
+  },
+  {
+    "id": 67,
+    "name": "Cognac Leather Boat Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Leather Boat Shoes",
+    "color": "Brown",
+    "suitable_body_types": ["rectangle"]
+  },
+  {
+    "id": 68,
+    "name": "Olive Suede Driving Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Driving Shoes",
+    "color": "Olive",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 69,
+    "name": "Minimalist Stone Leather Sneakers",
+    "category": "FOOTWEAR",
+    "sub_category": "Minimalist White Leather Sneakers",
+    "color": "Stone",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 70,
+    "name": "Chestnut Suede Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Brown",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 71,
+    "name": "Tan Suede Driving Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Driving Shoes",
+    "color": "Tan",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 72,
+    "name": "Navy Suede Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Navy",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 73,
+    "name": "Black Leather Boat Shoes",
+    "category": "FOOTWEAR",
+    "sub_category": "Leather Boat Shoes",
+    "color": "Black",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 74,
+    "name": "Minimalist Navy Leather Sneakers",
+    "category": "FOOTWEAR",
+    "sub_category": "Minimalist White Leather Sneakers",
+    "color": "Navy",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 75,
+    "name": "Dark Brown Leather Penny Loafers",
+    "category": "FOOTWEAR",
+    "sub_category": "Suede Penny Loafers",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 76,
+    "name": "Gold Vintage Minimalist Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 77,
+    "name": "Silver Vintage Minimalist Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Silver",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 78,
+    "name": "Dark Brown Leather Belt",
+    "category": "ACCESSORIES",
+    "sub_category": "Leather Belt",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 79,
+    "name": "Black Leather Belt",
+    "category": "ACCESSORIES",
+    "sub_category": "Leather Belt",
+    "color": "Black",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 80,
+    "name": "Tortoiseshell Classic Sunglasses",
+    "category": "ACCESSORIES",
+    "sub_category": "Classic Sunglasses",
+    "color": "Tortoiseshell",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 81,
+    "name": "Black Classic Sunglasses",
+    "category": "ACCESSORIES",
+    "sub_category": "Classic Sunglasses",
+    "color": "Black",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 82,
+    "name": "Gold Engraved Signet Ring",
+    "category": "ACCESSORIES",
+    "sub_category": "Signet Ring",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 83,
+    "name": "Silver Matte Signet Ring",
+    "category": "ACCESSORIES",
+    "sub_category": "Signet Ring",
+    "color": "Silver",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 84,
+    "name": "Gold Vintage Chronograph Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 85,
+    "name": "Silver Classic Tank Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Silver",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 86,
+    "name": "Tan Suede Leather Belt",
+    "category": "ACCESSORIES",
+    "sub_category": "Leather Belt",
+    "color": "Tan",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 87,
+    "name": "Mahogany Leather Belt",
+    "category": "ACCESSORIES",
+    "sub_category": "Leather Belt",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 88,
+    "name": "Honey Gold Classic Sunglasses",
+    "category": "ACCESSORIES",
+    "sub_category": "Classic Sunglasses",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 89,
+    "name": "Amber Classic Sunglasses",
+    "category": "ACCESSORIES",
+    "sub_category": "Classic Sunglasses",
+    "color": "Tortoiseshell",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 90,
+    "name": "Gold Onyx Signet Ring",
+    "category": "ACCESSORIES",
+    "sub_category": "Signet Ring",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder"]
+  },
+  {
+    "id": 91,
+    "name": "Silver Lapis Signet Ring",
+    "category": "ACCESSORIES",
+    "sub_category": "Signet Ring",
+    "color": "Silver",
+    "suitable_body_types": ["lean"]
+  },
+  {
+    "id": 92,
+    "name": "Gold Mesh Strap Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Gold",
+    "suitable_body_types": ["rectangle"]
+  },
+  {
+    "id": 93,
+    "name": "Silver Link Chain Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Silver",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 94,
+    "name": "Chestnut Woven Leather Belt",
+    "category": "ACCESSORIES",
+    "sub_category": "Leather Belt",
+    "color": "Brown",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 95,
+    "name": "Cognac Smooth Leather Belt",
+    "category": "ACCESSORIES",
+    "sub_category": "Leather Belt",
+    "color": "Brown",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 96,
+    "name": "Olive Green Classic Sunglasses",
+    "category": "ACCESSORIES",
+    "sub_category": "Classic Sunglasses",
+    "color": "Olive",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  },
+  {
+    "id": 97,
+    "name": "Crystal Clear Classic Sunglasses",
+    "category": "ACCESSORIES",
+    "sub_category": "Classic Sunglasses",
+    "color": "Silver",
+    "suitable_body_types": ["broad_shoulder", "lean"]
+  },
+  {
+    "id": 98,
+    "name": "Gold Diamond-Cut Signet Ring",
+    "category": "ACCESSORIES",
+    "sub_category": "Signet Ring",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder", "rectangle"]
+  },
+  {
+    "id": 99,
+    "name": "Silver Hammered Signet Ring",
+    "category": "ACCESSORIES",
+    "sub_category": "Signet Ring",
+    "color": "Silver",
+    "suitable_body_types": ["lean", "rectangle"]
+  },
+  {
+    "id": 100,
+    "name": "Gold Case Leather Strap Watch",
+    "category": "ACCESSORIES",
+    "sub_category": "Vintage Watch",
+    "color": "Gold",
+    "suitable_body_types": ["broad_shoulder", "lean", "rectangle"]
+  }
+]

@@ -51,14 +51,15 @@ export function ProductGrid({
     () =>
       outfitsDataset.filter((item) => {
         if (
-          item.gender !== gender ||
-          item.season !== selectedSeason ||
-          item.occasion !== selectedOccasion
+          item.gender.toLowerCase() !== gender.toLowerCase() ||
+          item.season.toLowerCase() !== selectedSeason.toLowerCase() ||
+          item.occasion.toLowerCase() !== selectedOccasion.toLowerCase()
         ) {
           return false
         }
-        if (category === 'all') return true
-        return item.category === categoryMap[category]
+        if (category.toLowerCase() === 'all') return true
+        const mapped = categoryMap[category.toLowerCase() as Exclude<ProductCategory, 'all'>];
+        return item.category.toLowerCase() === mapped?.toLowerCase()
       }),
     [gender, category, selectedSeason, selectedOccasion],
   )

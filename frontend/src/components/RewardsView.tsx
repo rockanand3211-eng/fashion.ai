@@ -12,7 +12,7 @@ const ACHIEVEMENTS: Achievement[] = [
   {
     id: 'ac1',
     title: 'Thrift Pioneer',
-    description: 'List your first item on the Closetly thrift marketplace.',
+    description: 'List your first item on the Klosetly thrift marketplace.',
     xpReward: 150,
     status: 'completed',
   },

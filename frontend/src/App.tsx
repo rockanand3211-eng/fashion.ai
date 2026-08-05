@@ -1,20 +1,20 @@
 import { useCallback, useEffect, useState } from 'react'
-import { AiStylistView } from './components/AiStylistView'
 import { HomeHeroView } from './components/HomeHeroView'
-import { MyClosetView } from './components/MyClosetView'
+import { MyClosetView, initialClosetItems } from './components/MyClosetView'
 import { ProfileForm } from './components/ProfileForm'
-import { ProfileLockOverlay } from './components/ProfileLockOverlay'
 import { ProductActionDrawer } from './components/ProductActionDrawer'
 import { ShopView } from './components/ShopView'
 import { StyleLoader } from './components/StyleLoader'
 import { ClosetBackdrop } from './components/layout/ClosetBackdrop'
 import { LuxuryNavBar } from './components/layout/LuxuryNavBar'
-import { WardrobeView } from './components/WardrobeView'
 import { WalletView } from './components/WalletView'
 import { ThriftBagView } from './components/ThriftBagView'
 import { RewardsView } from './components/RewardsView'
+import { WishlistView } from './components/WishlistView'
+import { CartView } from './components/CartView'
 import type {
   AppView,
+  ClosetCardItem,
   CollectionGender,
   Outfit,
   ProductCategory,
@@ -24,7 +24,7 @@ import type {
 const ANALYSIS_DURATION_MS = 4000
 
 function App() {
-  const [currentView, setCurrentView] = useState<AppView>('home')
+  const [view, setView] = useState<AppView>('home')
   const [collection, setCollection] = useState<CollectionGender>('men')
   const [category, setCategory] = useState<ProductCategory>('all')
   const [, setStyleProfile] = useState<StyleProfile | null>(null)
@@ -32,23 +32,56 @@ function App() {
   const [isAnalyzing, setIsAnalyzing] = useState(false)
   const [isProfileFormOpen, setIsProfileFormOpen] = useState(false)
   const [drawerOutfit, setDrawerOutfit] = useState<Outfit | null>(null)
-  const [shoppingBag, setShoppingBag] = useState<any[]>([])
+  const [cart, setCart] = useState<any[]>([])
+  const [wishlist, setWishlist] = useState<any[]>([])
   const [isBagOpen, setIsBagOpen] = useState(false)
   const [couponCode, setCouponCode] = useState("")
   const [appliedDiscount, setAppliedDiscount] = useState(0)
+  const [isAnalyzed, setIsAnalyzed] = useState(false)
+  const [aiOutfit, setAiOutfit] = useState<any>(null)
+  const [silhouetteUrl, setSilhouetteUrl] = useState<string>('')
 
-  const handleAddToBag = (product: any) => {
-    setShoppingBag((prevBag) => {
-      const exists = prevBag.find(item => item.id === product.id);
+  const [closetItems, setClosetItems] = useState<any[]>(initialClosetItems);
+  const [thriftBag, setThriftBag] = useState<any[]>([]);
+
+  const handleThriftItAction = (itemToThrift: any) => {
+    setThriftBag((prevBag) => {
+      const itemExists = prevBag.find(item => item.id === itemToThrift.id);
+      if (itemExists) return prevBag;
+      return [...prevBag, { ...itemToThrift, quantity: 1 }];
+    });
+
+    setClosetItems((prevItems) => prevItems.filter(item => item.id !== itemToThrift.id));
+
+    alert(`"${itemToThrift.title}" has been successfully transferred to your Thrift Bag for offloading!`);
+  };
+
+  const handleClosetItemAdded = useCallback((item: ClosetCardItem) => {
+    setClosetItems((prevItems) => [item, ...prevItems]);
+  }, []);
+
+  const addToBag = (product: any) => {
+    setCart((prevCart) => {
+      const exists = prevCart.find(item => item.id === product.id);
       if (exists) {
-        return prevBag.map(item => item.id === product.id ? { ...item, quantity: item.quantity + 1 } : item);
+        return prevCart.map(item => item.id === product.id ? { ...item, quantity: item.quantity + 1 } : item);
       }
-      return [...prevBag, { ...product, quantity: 1 }];
+      return [...prevCart, { ...product, quantity: 1 }];
+    });
+  };
+
+  const toggleWishlist = (item: any) => {
+    setWishlist((prevWishlist) => {
+      const exists = prevWishlist.some(w => w.id === item.id);
+      if (exists) {
+        return prevWishlist.filter(w => w.id !== item.id);
+      }
+      return [...prevWishlist, item];
     });
   };
 
   const updateQuantity = (id: any, delta: number) => {
-    setShoppingBag(prevBag => prevBag.map(item => {
+    setCart(prevCart => prevCart.map(item => {
       if (item.id === id) {
         const newQty = item.quantity + delta;
         return newQty > 0 ? { ...item, quantity: newQty } : item;
@@ -58,12 +91,12 @@ function App() {
   };
 
   const handleRemoveItem = (id: any) => {
-    setShoppingBag(prevBag => prevBag.filter(item => item.id !== id));
+    setCart(prevCart => prevCart.filter(item => item.id !== id));
   };
 
   // Handle calculations with multi-item quantities and active coupons
   const calculateSubtotal = () => {
-    return shoppingBag.reduce((total, item) => {
+    return cart.reduce((total, item) => {
       const priceNum = parseInt(item.price.replace(/[^\d]/g, ""), 10) || 0;
       return total + (priceNum * item.quantity);
     }, 0);
@@ -78,29 +111,29 @@ function App() {
     }
   };
 
-  const navigateTo = (view: AppView, path: string) => {
+  const navigateTo = (nextView: AppView, path: string) => {
     window.history.pushState({}, '', path)
-    setCurrentView(view)
+    setView(nextView)
   }
 
   useEffect(() => {
     const handlePopState = () => {
       const path = window.location.pathname
       if (path === '/wallet') {
-        setCurrentView('wallet')
+        setView('wallet')
       } else if (path === '/thriftbag') {
-        setCurrentView('thriftbag')
+        setView('thriftbag')
       } else if (path === '/rewards') {
-        setCurrentView('rewards')
+        setView('rewards')
       } else if (path === '/my-closet') {
-        setCurrentView('my-closet')
+        setView('my-closet')
       } else if (path === '/shop') {
-        setCurrentView('shop')
+        setView('shop')
       } else if (path === '/') {
-        setCurrentView('home')
+        setView('home')
       } else {
         // Simple fallback
-        setCurrentView('home')
+        setView('home')
       }
     }
 
@@ -115,21 +148,14 @@ function App() {
 
   const handleUploadPreprocessComplete = useCallback(() => {
     setIsAnalyzing(true)
-    setCurrentView('ai-stylist')
   }, [])
 
-  const isStylistLocked =
-    currentView === 'ai-stylist' &&
-    !isProfileComplete &&
-    !isAnalyzing &&
-    !isProfileFormOpen
-
   const showPageBackdrop =
-    currentView === 'shop' ||
-    currentView === 'my-closet' ||
-    currentView === 'wallet' ||
-    currentView === 'thriftbag' ||
-    currentView === 'rewards'
+    view === 'shop' ||
+    view === 'my-closet' ||
+    view === 'wallet' ||
+    view === 'thriftbag' ||
+    view === 'rewards'
 
   useEffect(() => {
     if (!isAnalyzing) return
@@ -149,21 +175,51 @@ function App() {
   }
 
   const renderView = () => {
-    switch (currentView) {
+    switch (view) {
       case 'home':
         return (
           <HomeHeroView
             onExploreCollection={() => navigateTo('shop', '/shop')}
             onViewTrends={() => navigateTo('shop', '/shop')}
             onThriftSelling={() => navigateTo('my-closet', '/my-closet')}
+            onAnalyzeExplore={(data) => {
+              if (data.success) {
+                setAiOutfit(data.recommendations);
+                setSilhouetteUrl(data.silhouette_url);
+                setIsAnalyzed(true);
+                setView('shop');
+              }
+            }}
           />
         )
       case 'shop':
-        return <ShopView onAddToBag={handleAddToBag} />
+        return (
+          <ShopView 
+            onAddToBag={addToBag} 
+            isAnalyzed={isAnalyzed} 
+            aiOutfit={aiOutfit} 
+            silhouetteUrl={silhouetteUrl} 
+            wishlist={wishlist}
+            toggleWishlist={toggleWishlist}
+          />
+        )
       case 'my-closet':
         return (
           <MyClosetView
             onUploadPreprocessComplete={handleUploadPreprocessComplete}
+            onClosetItemAdded={handleClosetItemAdded}
+            closetItems={closetItems}
+            handleThriftItAction={handleThriftItAction}
+            thriftBagCount={thriftBag.length}
+            isProfileComplete={isProfileComplete}
+            isAnalyzing={isAnalyzing}
+            isProfileFormOpen={isProfileFormOpen}
+            onCompleteProfile={() => setIsProfileFormOpen(true)}
+            collection={collection}
+            onCollectionChange={setCollection}
+            category={category}
+            onCategoryChange={setCategory}
+            onAddToBag={handleOpenOutfitDrawer}
           />
         )
       case 'wallet':
@@ -176,6 +232,8 @@ function App() {
         return (
           <ThriftBagView
             onBackToCloset={() => navigateTo('my-closet', '/my-closet')}
+            thriftBag={thriftBag}
+            setThriftBag={setThriftBag}
           />
         )
       case 'rewards':
@@ -185,13 +243,45 @@ function App() {
           />
         )
       case 'wishlist':
+        if (!wishlist) {
+          return (
+            <div className="mx-auto max-w-lg px-4 py-24 text-center">
+              <h1 className="font-serif text-3xl text-[#2C4A3F]">Wishlist</h1>
+              <p className="mt-3 font-sans text-sm text-[#64748B]">
+                Saved pieces will appear here.
+              </p>
+            </div>
+          )
+        }
         return (
-          <div className="mx-auto max-w-lg px-4 py-24 text-center">
-            <h1 className="font-serif text-3xl text-[#2C4A3F]">Wishlist</h1>
-            <p className="mt-3 font-sans text-sm text-[#64748B]">
-              Saved pieces will appear here.
-            </p>
-          </div>
+          <WishlistView
+            wishlist={wishlist}
+            toggleWishlist={toggleWishlist}
+            addToBag={addToBag}
+          />
+        )
+      case 'cart':
+        if (!cart) {
+          return (
+            <div className="mx-auto max-w-lg px-4 py-24 text-center">
+              <h1 className="font-serif text-3xl text-[#2C4A3F]">Shopping Bag</h1>
+              <p className="mt-3 font-sans text-sm text-[#64748B]">
+                Loading your bag...
+              </p>
+            </div>
+          )
+        }
+        return (
+          <CartView
+            cart={cart}
+            updateQuantity={updateQuantity}
+            handleRemoveItem={handleRemoveItem}
+            couponCode={couponCode}
+            setCouponCode={setCouponCode}
+            appliedDiscount={appliedDiscount}
+            applyCoupon={applyCoupon}
+            calculateSubtotal={calculateSubtotal}
+          />
         )
       case 'notification':
         return (
@@ -202,30 +292,13 @@ function App() {
             </p>
           </div>
         )
-      case 'ai-stylist':
-        if (isProfileComplete) {
-          return (
-            <div key="wardrobe-stylist" className="app-content-enter">
-              <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
-                <WardrobeView />
-              </div>
-            </div>
-          )
-        }
-        return (
-          <AiStylistView
-            collection={collection}
-            onCollectionChange={setCollection}
-            category={category}
-            onCategoryChange={setCategory}
-            isProfileComplete={isProfileComplete}
-            onAddToBag={handleOpenOutfitDrawer}
-            onUploadPreprocessComplete={handleUploadPreprocessComplete}
-          />
-        )
       default:
         return null
     }
+  }
+
+  if (!view) {
+    setView('shop')
   }
 
   return (
@@ -238,39 +311,31 @@ function App() {
         }`}
       >
         <LuxuryNavBar
-          shoppingBagCount={shoppingBag.length}
+          shoppingBagCount={cart?.length || 0}
           onBagClick={() => setIsBagOpen(true)}
           activeView={
-            currentView === 'wallet' || currentView === 'thriftbag' || currentView === 'rewards'
+            view === 'wallet' || view === 'thriftbag' || view === 'rewards'
               ? 'my-closet'
-              : currentView
+              : view
           }
-          onNavigate={(view) => {
+          onNavigate={(nextView) => {
             const pathMap: Record<AppView, string> = {
               home: '/',
               shop: '/shop',
               'my-closet': '/my-closet',
               notification: '/notification',
               wishlist: '/wishlist',
-              'ai-stylist': '/ai-stylist',
               wallet: '/wallet',
               thriftbag: '/thriftbag',
               rewards: '/rewards',
+              cart: '/cart',
             }
-            navigateTo(view, pathMap[view] || '/')
+            navigateTo(nextView, pathMap[nextView] || '/')
           }}
         />
 
         <main className="min-h-screen pt-24 lg:pt-20">{renderView()}</main>
       </div>
-
-      {isStylistLocked && (
-        <ProfileLockOverlay
-          onCompleteProfile={() => setIsProfileFormOpen(true)}
-          onUploadPreprocessComplete={handleUploadPreprocessComplete}
-          onClose={() => navigateTo('home', '/')}
-        />
-      )}
 
       {isAnalyzing && (
         <div
@@ -313,7 +378,7 @@ function App() {
           <div className="p-6 border-b border-slate-100 flex items-center justify-between">
             <h3 className="text-xl font-bold text-slate-800 flex items-center gap-2">
               <span>Shopping Bag</span>
-              <span className="text-sm bg-black text-white px-2.5 py-0.5 rounded-full font-medium">{shoppingBag.reduce((sum, i) => sum + i.quantity, 0)}</span>
+              <span className="text-sm bg-black text-white px-2.5 py-0.5 rounded-full font-medium">{cart.reduce((sum, i) => sum + i.quantity, 0)}</span>
             </h3>
             <button onClick={() => setIsBagOpen(false)} className="p-2 text-slate-400 hover:text-slate-800 rounded-full hover:bg-slate-100 transition-colors">
               <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -324,7 +389,7 @@ function App() {
 
           {/* Drawer Dynamic Scrollable Body Area */}
           <div className="flex-1 overflow-y-auto p-6 space-y-4">
-            {shoppingBag.length === 0 ? (
+            {cart.length === 0 ? (
               <div className="h-full flex flex-col items-center justify-center text-center space-y-3 opacity-60">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-16 w-16 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
@@ -332,7 +397,7 @@ function App() {
                 <p className="text-slate-500 font-medium">Your digital bag is empty.</p>
               </div>
             ) : (
-              shoppingBag.map((item, index) => (
+              cart.map((item, index) => (
                 <div key={item.id || index} className="flex items-center gap-4 bg-white p-3 border border-slate-100 rounded-2xl shadow-sm relative animate-fadeIn">
                   <img src={item.img} alt={item.title} className="w-20 h-24 object-cover rounded-xl" />
                   
@@ -364,7 +429,7 @@ function App() {
           </div>
 
           {/* Drawer Dynamic Bill Summary Footer Block */}
-          {shoppingBag.length > 0 && (
+          {cart.length > 0 && (
             <div className="p-6 border-t border-slate-100 bg-slate-50/50 space-y-4">
               {/* High-End Coupon Wrapper Block Layout */}
               <div className="p-4 bg-emerald-50/50 border border-emerald-800/10 rounded-2xl mb-2 flex items-center justify-between gap-2">

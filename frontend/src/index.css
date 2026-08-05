@@ -198,3 +198,47 @@ body {
 .preprocess-log {
   font-variant-numeric: tabular-nums;
 }
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.scale-up-animation {
+  animation: scaleUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Navigation Icon Pop/Pulse Effect */
+@keyframes navIconPop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.35);
+    background-color: rgba(38, 67, 56, 0.1);
+    box-shadow: 0 0 15px rgba(38, 67, 56, 0.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.nav-icon-pop {
+  animation: navIconPop 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards !important;
+}
+

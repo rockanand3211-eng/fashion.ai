@@ -10,8 +10,14 @@ export const getProducts = async (req, res) => {
     const { search, category } = req.query;
     const query = {};
 
+    const isBaselineDefault = (val) => {
+      if (!val) return true;
+      const clean = val.trim().toLowerCase();
+      return clean === '' || clean === 'all' || clean === 'none' || clean === 'undefined' || clean === 'null';
+    };
+
     // 1. Text Search Filter (Case-insensitive regex matching title, category, or theme)
-    if (search && search.trim() !== '') {
+    if (!isBaselineDefault(search)) {
       const searchRegex = new RegExp(search.trim(), 'i');
       query.$or = [
         { title: searchRegex },
@@ -21,20 +27,22 @@ export const getProducts = async (req, res) => {
     }
 
     // 2. Category Filter Token Mapping
-    if (category && category !== 'All') {
+    if (!isBaselineDefault(category)) {
+      const normCategory = category.trim().toLowerCase();
       let categoryFilter = {};
 
-      switch (category) {
-        case 'Shirts':
+      switch (normCategory) {
+        case 'shirts':
           categoryFilter = { title: { $regex: 'shirt', $options: 'i' } };
           break;
-        case 'Pants':
+        case 'pants':
           categoryFilter = { title: { $regex: 'pants', $options: 'i' } };
           break;
-        case 'Tops':
+        case 'tops':
           categoryFilter = { title: { $regex: 'hoodie', $options: 'i' } };
           break;
-        case "Men's Wear":
+        case "men's wear":
+        case 'mens wear':
           categoryFilter = {
             $or: [
               { category: { $regex: 'formalwear', $options: 'i' } },
@@ -43,7 +51,8 @@ export const getProducts = async (req, res) => {
             ],
           };
           break;
-        case "Women's Wear":
+        case "women's wear":
+        case 'womens wear':
           categoryFilter = {
             $or: [
               { category: { $regex: 'summer', $options: 'i' } },
@@ -53,7 +62,7 @@ export const getProducts = async (req, res) => {
           break;
         default:
           // Fallback direct match
-          categoryFilter = { category: { $regex: category, $options: 'i' } };
+          categoryFilter = { category: { $regex: normCategory, $options: 'i' } };
       }
 
       // Combine search and category filters

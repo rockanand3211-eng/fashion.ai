@@ -1,0 +1,2733 @@
+[
+  {
+    "id": "1f344862-ffe7-4724-a2c0-3a756025a523",
+    "name": "Tailored Black Hoodie",
+    "category": "Top",
+    "subCategory": "Hoodie",
+    "dominantColors": [
+      "Black",
+      "Camel"
+    ],
+    "formalityScore": 5,
+    "warmthRating": 3,
+    "silhouette": "Tailored",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-04-05T17:52:17.942Z",
+      "2026-05-16T17:52:17.942Z"
+    ]
+  },
+  {
+    "id": "7f6f90dc-360d-405d-a2a9-f81d9b375a84",
+    "name": "Boxy Beige Tank Top",
+    "category": "Top",
+    "subCategory": "Tank Top",
+    "dominantColors": [
+      "Beige"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 2,
+    "silhouette": "Boxy",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-02-05T17:52:17.962Z",
+      "2026-02-13T17:52:17.962Z",
+      "2026-03-06T17:52:17.962Z",
+      "2026-03-29T17:52:17.962Z",
+      "2026-04-05T17:52:17.962Z",
+      "2026-04-15T17:52:17.962Z",
+      "2026-04-19T17:52:17.962Z",
+      "2026-04-26T17:52:17.962Z",
+      "2026-04-30T17:52:17.962Z",
+      "2026-05-31T17:52:17.962Z",
+      "2026-06-30T17:52:17.962Z",
+      "2026-07-07T17:52:17.962Z",
+      "2026-07-15T17:52:17.962Z",
+      "2026-07-16T17:52:17.962Z",
+      "2026-07-21T17:52:17.962Z"
+    ]
+  },
+  {
+    "id": "11605cf1-8fdb-4a3f-b965-8bb6e159cc4c",
+    "name": "Slim Charcoal Tank Top",
+    "category": "Top",
+    "subCategory": "Tank Top",
+    "dominantColors": [
+      "Charcoal",
+      "Denim Blue"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 3,
+    "silhouette": "Slim",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-04-26T17:52:17.963Z",
+      "2026-04-27T17:52:17.963Z",
+      "2026-05-18T17:52:17.963Z",
+      "2026-05-26T17:52:17.963Z",
+      "2026-06-16T17:52:17.963Z",
+      "2026-06-30T17:52:17.963Z",
+      "2026-07-09T17:52:17.963Z",
+      "2026-07-18T17:52:17.963Z",
+      "2026-07-25T17:52:17.963Z"
+    ]
+  },
+  {
+    "id": "92b5519a-f45a-4598-8b3d-99ddb4fcc06f",
+    "name": "A-Line Charcoal Hoodie",
+    "category": "Top",
+    "subCategory": "Hoodie",
+    "dominantColors": [
+      "Charcoal",
+      "Grey"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 1,
+    "silhouette": "A-Line",
+    "texture": "Denim",
+    "usageHistory": [
+      "2026-02-28T17:52:17.963Z",
+      "2026-03-12T17:52:17.963Z",
+      "2026-03-31T17:52:17.963Z",
+      "2026-04-02T17:52:17.963Z",
+      "2026-04-06T17:52:17.963Z",
+      "2026-04-17T17:52:17.963Z",
+      "2026-04-27T17:52:17.963Z",
+      "2026-05-12T17:52:17.963Z",
+      "2026-05-17T17:52:17.963Z",
+      "2026-05-25T17:52:17.963Z",
+      "2026-06-21T17:52:17.963Z",
+      "2026-06-23T17:52:17.963Z",
+      "2026-07-03T17:52:17.963Z",
+      "2026-07-11T17:52:17.963Z",
+      "2026-07-13T17:52:17.963Z"
+    ]
+  },
+  {
+    "id": "f4d6106d-5d99-48e5-9ab2-94a373d9fd00",
+    "name": "Boxy Denim Blue Shirt",
+    "category": "Top",
+    "subCategory": "Shirt",
+    "dominantColors": [
+      "Denim Blue"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 6,
+    "silhouette": "Boxy",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-03-20T17:52:17.963Z",
+      "2026-05-11T17:52:17.963Z"
+    ]
+  },
+  {
+    "id": "f56df893-98d1-4b21-82ee-7723f1a4d12b",
+    "name": "Slim Grey Polo",
+    "category": "Top",
+    "subCategory": "Polo",
+    "dominantColors": [
+      "Grey"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 7,
+    "silhouette": "Slim",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-02-04T17:52:17.963Z",
+      "2026-04-05T17:52:17.963Z",
+      "2026-04-26T17:52:17.963Z",
+      "2026-07-04T17:52:17.963Z"
+    ]
+  },
+  {
+    "id": "f0946c34-54c8-46d9-a372-b53bfea39fe4",
+    "name": "Tailored Burgundy Hoodie",
+    "category": "Top",
+    "subCategory": "Hoodie",
+    "dominantColors": [
+      "Burgundy",
+      "Grey"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 7,
+    "silhouette": "Tailored",
+    "texture": "Fleece",
+    "usageHistory": [
+      "2026-02-16T17:52:17.963Z",
+      "2026-03-19T17:52:17.963Z",
+      "2026-05-09T17:52:17.963Z",
+      "2026-05-30T17:52:17.963Z",
+      "2026-06-09T17:52:17.963Z",
+      "2026-06-17T17:52:17.963Z",
+      "2026-06-23T17:52:17.963Z",
+      "2026-06-26T17:52:17.963Z",
+      "2026-07-01T17:52:17.963Z"
+    ]
+  },
+  {
+    "id": "cc46711e-3c8f-4cca-8856-bef4a178038c",
+    "name": "Boxy White T-Shirt",
+    "category": "Top",
+    "subCategory": "T-Shirt",
+    "dominantColors": [
+      "White"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 4,
+    "silhouette": "Boxy",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-04-24T17:52:17.963Z",
+      "2026-05-26T17:52:17.963Z",
+      "2026-06-05T17:52:17.963Z",
+      "2026-06-07T17:52:17.963Z",
+      "2026-07-20T17:52:17.963Z",
+      "2026-07-28T17:52:17.963Z",
+      "2026-07-28T17:52:17.963Z"
+    ]
+  },
+  {
+    "id": "7a5e238a-1858-4c36-8c32-08cbe51b87af",
+    "name": "Boxy Charcoal Polo",
+    "category": "Top",
+    "subCategory": "Polo",
+    "dominantColors": [
+      "Charcoal"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 3,
+    "silhouette": "Boxy",
+    "texture": "Corduroy",
+    "usageHistory": []
+  },
+  {
+    "id": "6ce70a42-8ba8-4692-b110-505133cca90f",
+    "name": "Boxy Cream Hoodie",
+    "category": "Top",
+    "subCategory": "Hoodie",
+    "dominantColors": [
+      "Cream"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 5,
+    "silhouette": "Boxy",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-03-08T17:52:17.964Z",
+      "2026-06-15T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "91d2a46e-f5cd-4a9b-b804-72eca34ecb89",
+    "name": "Boxy Burgundy Polo",
+    "category": "Top",
+    "subCategory": "Polo",
+    "dominantColors": [
+      "Burgundy",
+      "Denim Blue"
+    ],
+    "formalityScore": 5,
+    "warmthRating": 9,
+    "silhouette": "Boxy",
+    "texture": "Denim",
+    "usageHistory": [
+      "2026-02-19T17:52:17.964Z",
+      "2026-02-26T17:52:17.964Z",
+      "2026-03-13T17:52:17.964Z",
+      "2026-03-27T17:52:17.964Z",
+      "2026-04-04T17:52:17.964Z",
+      "2026-04-18T17:52:17.964Z",
+      "2026-04-29T17:52:17.964Z",
+      "2026-04-29T17:52:17.964Z",
+      "2026-05-06T17:52:17.964Z",
+      "2026-05-19T17:52:17.964Z",
+      "2026-06-19T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "eaaa480c-4894-4f2b-ac49-c492fdeb0803",
+    "name": "A-Line Beige Tank Top",
+    "category": "Top",
+    "subCategory": "Tank Top",
+    "dominantColors": [
+      "Beige"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 6,
+    "silhouette": "A-Line",
+    "texture": "Suede",
+    "usageHistory": [
+      "2026-05-21T17:52:17.964Z",
+      "2026-06-07T17:52:17.964Z",
+      "2026-06-10T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "5863a817-1d77-41aa-aca9-83606babccfd",
+    "name": "Tailored Denim Blue Sweater",
+    "category": "Top",
+    "subCategory": "Sweater",
+    "dominantColors": [
+      "Denim Blue"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 8,
+    "silhouette": "Tailored",
+    "texture": "Satin",
+    "usageHistory": [
+      "2026-02-08T17:52:17.964Z",
+      "2026-02-09T17:52:17.964Z",
+      "2026-02-19T17:52:17.964Z",
+      "2026-05-13T17:52:17.964Z",
+      "2026-05-28T17:52:17.964Z",
+      "2026-06-22T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "db08cd11-6094-49da-ad60-20677968bd07",
+    "name": "Boxy White Tank Top",
+    "category": "Top",
+    "subCategory": "Tank Top",
+    "dominantColors": [
+      "White"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 9,
+    "silhouette": "Boxy",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-09T17:52:17.964Z",
+      "2026-07-27T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "858d3078-779d-40c8-898f-97870e3de587",
+    "name": "Slim Burgundy Blouse",
+    "category": "Top",
+    "subCategory": "Blouse",
+    "dominantColors": [
+      "Burgundy",
+      "Cream"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 3,
+    "silhouette": "Slim",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-02-05T17:52:17.964Z",
+      "2026-02-27T17:52:17.964Z",
+      "2026-03-22T17:52:17.964Z",
+      "2026-04-17T17:52:17.964Z",
+      "2026-04-28T17:52:17.964Z",
+      "2026-06-06T17:52:17.964Z",
+      "2026-07-12T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "89e2e4b9-71a2-477c-a189-e2976c4ac11f",
+    "name": "Tailored Black Tank Top",
+    "category": "Top",
+    "subCategory": "Tank Top",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 5,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-02-10T17:52:17.964Z",
+      "2026-03-19T17:52:17.964Z",
+      "2026-04-03T17:52:17.964Z",
+      "2026-04-23T17:52:17.964Z",
+      "2026-07-02T17:52:17.964Z",
+      "2026-07-25T17:52:17.964Z",
+      "2026-07-29T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "c81272b8-4a53-4a57-94d3-56202ceb1f86",
+    "name": "A-Line Charcoal Polo",
+    "category": "Top",
+    "subCategory": "Polo",
+    "dominantColors": [
+      "Charcoal"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 1,
+    "silhouette": "A-Line",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-14T17:52:17.964Z",
+      "2026-02-19T17:52:17.964Z",
+      "2026-03-05T17:52:17.964Z",
+      "2026-03-14T17:52:17.964Z",
+      "2026-03-15T17:52:17.964Z",
+      "2026-04-05T17:52:17.964Z",
+      "2026-04-30T17:52:17.964Z",
+      "2026-05-27T17:52:17.964Z",
+      "2026-06-13T17:52:17.964Z",
+      "2026-06-18T17:52:17.964Z"
+    ]
+  },
+  {
+    "id": "47f939d2-db6e-4fe4-92bf-66069e246c4f",
+    "name": "Boxy Black Blouse",
+    "category": "Top",
+    "subCategory": "Blouse",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 4,
+    "silhouette": "Boxy",
+    "texture": "Satin",
+    "usageHistory": [
+      "2026-05-29T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "3e7ac20e-dc20-4d62-befe-82130d60c79d",
+    "name": "Boxy Cream T-Shirt",
+    "category": "Top",
+    "subCategory": "T-Shirt",
+    "dominantColors": [
+      "Cream",
+      "Navy"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 2,
+    "silhouette": "Boxy",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-02-06T17:52:17.965Z",
+      "2026-02-17T17:52:17.965Z",
+      "2026-02-26T17:52:17.965Z",
+      "2026-03-15T17:52:17.965Z",
+      "2026-03-18T17:52:17.965Z",
+      "2026-03-19T17:52:17.965Z",
+      "2026-03-20T17:52:17.965Z",
+      "2026-04-08T17:52:17.965Z",
+      "2026-06-14T17:52:17.965Z",
+      "2026-06-15T17:52:17.965Z",
+      "2026-06-18T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "0c4560be-f65f-4dd2-819b-8094e9ead730",
+    "name": "Slim Cream T-Shirt",
+    "category": "Top",
+    "subCategory": "T-Shirt",
+    "dominantColors": [
+      "Cream",
+      "Ivory"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 1,
+    "silhouette": "Slim",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-22T17:52:17.965Z",
+      "2026-04-01T17:52:17.965Z",
+      "2026-04-27T17:52:17.965Z",
+      "2026-06-09T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "7efa10e5-13e1-47cb-a95c-367f69c99cf8",
+    "name": "Tailored Black Polo",
+    "category": "Top",
+    "subCategory": "Polo",
+    "dominantColors": [
+      "Black",
+      "Denim Blue"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 6,
+    "silhouette": "Tailored",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-03-13T17:52:17.965Z",
+      "2026-03-31T17:52:17.965Z",
+      "2026-04-08T17:52:17.965Z",
+      "2026-04-17T17:52:17.965Z",
+      "2026-05-19T17:52:17.965Z",
+      "2026-06-15T17:52:17.965Z",
+      "2026-06-27T17:52:17.965Z",
+      "2026-06-28T17:52:17.965Z",
+      "2026-07-11T17:52:17.965Z",
+      "2026-07-11T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "91f5669e-2a68-4cf3-a4a7-b4da552187a6",
+    "name": "Slim Cream Blouse",
+    "category": "Top",
+    "subCategory": "Blouse",
+    "dominantColors": [
+      "Cream",
+      "Burgundy"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 4,
+    "silhouette": "Slim",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-02-27T17:52:17.965Z",
+      "2026-03-02T17:52:17.965Z",
+      "2026-04-04T17:52:17.965Z",
+      "2026-06-27T17:52:17.965Z",
+      "2026-07-15T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "79e482e9-0145-49df-8630-a8d361535801",
+    "name": "Boxy Tan Blouse",
+    "category": "Top",
+    "subCategory": "Blouse",
+    "dominantColors": [
+      "Tan"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 8,
+    "silhouette": "Boxy",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-05-21T17:52:17.965Z",
+      "2026-06-14T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "083dfdb2-2b9d-47e5-905e-2a814c16ea90",
+    "name": "A-Line Tan Shirt",
+    "category": "Top",
+    "subCategory": "Shirt",
+    "dominantColors": [
+      "Tan",
+      "Sage"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 3,
+    "silhouette": "A-Line",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-15T17:52:17.965Z",
+      "2026-02-15T17:52:17.965Z",
+      "2026-02-16T17:52:17.965Z",
+      "2026-03-04T17:52:17.965Z",
+      "2026-05-12T17:52:17.965Z",
+      "2026-05-13T17:52:17.965Z",
+      "2026-05-22T17:52:17.965Z",
+      "2026-05-27T17:52:17.965Z",
+      "2026-05-28T17:52:17.965Z",
+      "2026-06-11T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "be85a352-b134-472d-9a15-92f318db8a69",
+    "name": "A-Line Burgundy Blouse",
+    "category": "Top",
+    "subCategory": "Blouse",
+    "dominantColors": [
+      "Burgundy",
+      "Charcoal"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 10,
+    "silhouette": "A-Line",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-02-11T17:52:17.965Z",
+      "2026-02-19T17:52:17.965Z",
+      "2026-04-10T17:52:17.965Z",
+      "2026-07-29T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "5e9171ee-7a85-4e6c-b5af-756aeb0e5437",
+    "name": "Oversized White Polo",
+    "category": "Top",
+    "subCategory": "Polo",
+    "dominantColors": [
+      "White",
+      "Black"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 9,
+    "silhouette": "Oversized",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-09T17:52:17.965Z",
+      "2026-03-01T17:52:17.965Z",
+      "2026-04-03T17:52:17.965Z",
+      "2026-04-06T17:52:17.965Z",
+      "2026-05-01T17:52:17.965Z",
+      "2026-05-04T17:52:17.965Z",
+      "2026-05-05T17:52:17.965Z",
+      "2026-05-10T17:52:17.965Z",
+      "2026-05-15T17:52:17.965Z",
+      "2026-05-29T17:52:17.965Z",
+      "2026-06-17T17:52:17.965Z",
+      "2026-07-06T17:52:17.965Z",
+      "2026-07-08T17:52:17.965Z",
+      "2026-08-01T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "f1b7a487-f6aa-4ada-a908-8cad56872406",
+    "name": "A-Line Burgundy Shirt",
+    "category": "Top",
+    "subCategory": "Shirt",
+    "dominantColors": [
+      "Burgundy",
+      "Cream"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 5,
+    "silhouette": "A-Line",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-03-25T17:52:17.965Z",
+      "2026-03-30T17:52:17.965Z",
+      "2026-03-31T17:52:17.965Z",
+      "2026-04-21T17:52:17.965Z",
+      "2026-05-01T17:52:17.965Z",
+      "2026-05-12T17:52:17.965Z",
+      "2026-06-02T17:52:17.965Z",
+      "2026-06-04T17:52:17.965Z",
+      "2026-06-10T17:52:17.965Z",
+      "2026-06-27T17:52:17.965Z",
+      "2026-06-27T17:52:17.965Z",
+      "2026-06-28T17:52:17.965Z",
+      "2026-07-02T17:52:17.965Z",
+      "2026-07-03T17:52:17.965Z",
+      "2026-07-22T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "ab33d6ba-c9ae-479f-85a7-fddd9356d60b",
+    "name": "Slim Charcoal Hoodie",
+    "category": "Top",
+    "subCategory": "Hoodie",
+    "dominantColors": [
+      "Charcoal",
+      "Olive"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 8,
+    "silhouette": "Slim",
+    "texture": "Satin",
+    "usageHistory": [
+      "2026-02-13T17:52:17.965Z",
+      "2026-03-06T17:52:17.965Z",
+      "2026-03-07T17:52:17.965Z",
+      "2026-03-28T17:52:17.965Z",
+      "2026-05-10T17:52:17.965Z",
+      "2026-05-16T17:52:17.965Z",
+      "2026-06-14T17:52:17.965Z",
+      "2026-06-26T17:52:17.965Z",
+      "2026-07-19T17:52:17.965Z",
+      "2026-07-25T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "37f50f75-da7e-4bad-8997-288b6d2b1c1a",
+    "name": "Slim Ivory Blouse",
+    "category": "Top",
+    "subCategory": "Blouse",
+    "dominantColors": [
+      "Ivory"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 5,
+    "silhouette": "Slim",
+    "texture": "Fleece",
+    "usageHistory": [
+      "2026-02-13T17:52:17.965Z",
+      "2026-03-31T17:52:17.965Z",
+      "2026-04-17T17:52:17.965Z",
+      "2026-05-10T17:52:17.965Z",
+      "2026-05-30T17:52:17.965Z",
+      "2026-06-24T17:52:17.965Z",
+      "2026-07-17T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "780a7880-27ce-430a-81bd-7c6ed037dd4f",
+    "name": "A-Line Beige Tank Top",
+    "category": "Top",
+    "subCategory": "Tank Top",
+    "dominantColors": [
+      "Beige"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 7,
+    "silhouette": "A-Line",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-02-05T17:52:17.965Z",
+      "2026-02-07T17:52:17.965Z",
+      "2026-02-14T17:52:17.965Z",
+      "2026-03-13T17:52:17.965Z",
+      "2026-03-16T17:52:17.965Z",
+      "2026-03-17T17:52:17.965Z",
+      "2026-03-21T17:52:17.965Z",
+      "2026-04-27T17:52:17.965Z",
+      "2026-07-28T17:52:17.965Z",
+      "2026-07-30T17:52:17.965Z"
+    ]
+  },
+  {
+    "id": "b642136e-7a8c-4f79-858e-8bfe288e82c1",
+    "name": "Boxy Black Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Black",
+      "Cream"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 7,
+    "silhouette": "Boxy",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-02-18T17:52:17.966Z",
+      "2026-02-27T17:52:17.966Z",
+      "2026-03-09T17:52:17.966Z",
+      "2026-03-10T17:52:17.966Z",
+      "2026-03-22T17:52:17.966Z",
+      "2026-04-02T17:52:17.966Z",
+      "2026-04-08T17:52:17.966Z",
+      "2026-04-09T17:52:17.966Z",
+      "2026-04-09T17:52:17.966Z",
+      "2026-04-23T17:52:17.966Z",
+      "2026-05-11T17:52:17.966Z",
+      "2026-06-19T17:52:17.966Z",
+      "2026-06-28T17:52:17.966Z"
+    ]
+  },
+  {
+    "id": "7e20cf21-2168-4d98-b646-222b817312bb",
+    "name": "Tailored Black Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Black",
+      "White"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 7,
+    "silhouette": "Tailored",
+    "texture": "Suede",
+    "usageHistory": [
+      "2026-04-26T17:52:17.966Z",
+      "2026-07-28T17:52:17.966Z"
+    ]
+  },
+  {
+    "id": "91e053f2-cef3-4385-9765-3a691b03d020",
+    "name": "Boxy White Shorts",
+    "category": "Bottom",
+    "subCategory": "Shorts",
+    "dominantColors": [
+      "White",
+      "Tan"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 3,
+    "silhouette": "Boxy",
+    "texture": "Fleece",
+    "usageHistory": []
+  },
+  {
+    "id": "7a5c864d-a62b-4e89-85be-8d8a21cca610",
+    "name": "A-Line Ivory Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Ivory"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 5,
+    "silhouette": "A-Line",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-06-23T17:52:17.966Z",
+      "2026-07-02T17:52:17.966Z",
+      "2026-07-10T17:52:17.966Z"
+    ]
+  },
+  {
+    "id": "418eda4f-a7b1-4977-a459-5e8c622185fa",
+    "name": "Tailored Cream Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Cream"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 7,
+    "silhouette": "Tailored",
+    "texture": "Cashmere",
+    "usageHistory": []
+  },
+  {
+    "id": "3dbcc092-6c8a-46f9-aeec-034b14f48f9e",
+    "name": "Slim Black Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 6,
+    "silhouette": "Slim",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-21T17:52:17.966Z",
+      "2026-03-24T17:52:17.966Z",
+      "2026-04-08T17:52:17.966Z",
+      "2026-05-26T17:52:17.966Z",
+      "2026-07-07T17:52:17.966Z",
+      "2026-07-07T17:52:17.966Z",
+      "2026-07-10T17:52:17.966Z",
+      "2026-07-13T17:52:17.966Z",
+      "2026-07-30T17:52:17.966Z"
+    ]
+  },
+  {
+    "id": "e513f523-5b15-4beb-a845-492eeb6ab5f3",
+    "name": "Boxy Cream Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Cream",
+      "Denim Blue"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 10,
+    "silhouette": "Boxy",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-07T17:52:17.966Z",
+      "2026-02-14T17:52:17.966Z",
+      "2026-02-14T17:52:17.966Z",
+      "2026-02-15T17:52:17.966Z",
+      "2026-02-28T17:52:17.966Z",
+      "2026-03-01T17:52:17.966Z",
+      "2026-03-05T17:52:17.966Z",
+      "2026-03-07T17:52:17.966Z",
+      "2026-03-15T17:52:17.966Z",
+      "2026-05-03T17:52:17.966Z",
+      "2026-05-08T17:52:17.966Z",
+      "2026-05-10T17:52:17.966Z",
+      "2026-05-11T17:52:17.966Z",
+      "2026-06-02T17:52:17.966Z",
+      "2026-06-04T17:52:17.966Z"
+    ]
+  },
+  {
+    "id": "175e64fa-bc82-41a9-9bd0-9d63f6d9955a",
+    "name": "Boxy Olive Shorts",
+    "category": "Bottom",
+    "subCategory": "Shorts",
+    "dominantColors": [
+      "Olive"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 4,
+    "silhouette": "Boxy",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-03-03T17:52:17.967Z",
+      "2026-04-14T17:52:17.967Z",
+      "2026-04-18T17:52:17.967Z",
+      "2026-04-29T17:52:17.967Z",
+      "2026-05-29T17:52:17.967Z",
+      "2026-07-22T17:52:17.967Z",
+      "2026-07-30T17:52:17.967Z"
+    ]
+  },
+  {
+    "id": "3144c74f-f99e-4296-9e5e-1247875cbc39",
+    "name": "A-Line Black Shorts",
+    "category": "Bottom",
+    "subCategory": "Shorts",
+    "dominantColors": [
+      "Black",
+      "Sage"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 4,
+    "silhouette": "A-Line",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-04-06T17:52:17.967Z",
+      "2026-04-28T17:52:17.967Z",
+      "2026-05-29T17:52:17.967Z"
+    ]
+  },
+  {
+    "id": "e5bcf8e3-734b-443b-94f0-9ba9d4ccb7de",
+    "name": "Tailored Burgundy Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Burgundy"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 1,
+    "silhouette": "Tailored",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-02-12T17:52:17.967Z",
+      "2026-03-30T17:52:17.967Z",
+      "2026-06-02T17:52:17.967Z",
+      "2026-07-26T17:52:17.967Z"
+    ]
+  },
+  {
+    "id": "b6181ae7-5ab8-4d7a-bb64-a6bf5ce4f79a",
+    "name": "A-Line Black Jeans",
+    "category": "Bottom",
+    "subCategory": "Jeans",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 3,
+    "silhouette": "A-Line",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-02-14T17:52:17.967Z",
+      "2026-02-17T17:52:17.967Z",
+      "2026-04-03T17:52:17.967Z",
+      "2026-04-09T17:52:17.967Z",
+      "2026-04-11T17:52:17.967Z",
+      "2026-04-21T17:52:17.967Z",
+      "2026-05-06T17:52:17.967Z",
+      "2026-05-08T17:52:17.967Z",
+      "2026-06-30T17:52:17.967Z",
+      "2026-07-08T17:52:17.967Z",
+      "2026-07-15T17:52:17.967Z",
+      "2026-08-01T17:52:17.967Z"
+    ]
+  },
+  {
+    "id": "7e446136-42f1-4343-b675-b6f774f66571",
+    "name": "A-Line Navy Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Navy",
+      "Sage"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 2,
+    "silhouette": "A-Line",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-08T17:52:17.967Z",
+      "2026-02-08T17:52:17.967Z",
+      "2026-03-20T17:52:17.967Z",
+      "2026-03-22T17:52:17.967Z",
+      "2026-03-28T17:52:17.967Z",
+      "2026-04-16T17:52:17.967Z",
+      "2026-04-26T17:52:17.967Z",
+      "2026-05-02T17:52:17.967Z",
+      "2026-05-02T17:52:17.967Z",
+      "2026-05-09T17:52:17.967Z",
+      "2026-05-15T17:52:17.967Z",
+      "2026-06-30T17:52:17.967Z",
+      "2026-07-12T17:52:17.967Z",
+      "2026-07-24T17:52:17.967Z",
+      "2026-07-28T17:52:17.967Z"
+    ]
+  },
+  {
+    "id": "73f57fc2-2b2f-424e-96ef-6e7557c8580f",
+    "name": "Boxy Grey Joggers",
+    "category": "Bottom",
+    "subCategory": "Joggers",
+    "dominantColors": [
+      "Grey",
+      "Black"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 1,
+    "silhouette": "Boxy",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-12T17:52:17.967Z",
+      "2026-02-24T17:52:17.967Z",
+      "2026-03-17T17:52:17.967Z",
+      "2026-03-23T17:52:17.967Z",
+      "2026-04-10T17:52:17.967Z",
+      "2026-04-19T17:52:17.967Z",
+      "2026-04-30T17:52:17.967Z",
+      "2026-07-04T17:52:17.967Z",
+      "2026-07-08T17:52:17.967Z",
+      "2026-07-13T17:52:17.967Z",
+      "2026-07-29T17:52:17.967Z",
+      "2026-07-30T17:52:17.967Z"
+    ]
+  },
+  {
+    "id": "8b541868-cc5a-44f5-9ba8-5947da2c42ed",
+    "name": "A-Line Cream Jeans",
+    "category": "Bottom",
+    "subCategory": "Jeans",
+    "dominantColors": [
+      "Cream"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 6,
+    "silhouette": "A-Line",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-05T17:52:17.968Z",
+      "2026-04-10T17:52:17.968Z",
+      "2026-04-20T17:52:17.968Z",
+      "2026-05-14T17:52:17.968Z",
+      "2026-05-28T17:52:17.968Z",
+      "2026-05-30T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "9c51a80a-3fbf-4878-ad66-d94db0f10fc1",
+    "name": "Oversized Olive Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Olive"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 5,
+    "silhouette": "Oversized",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-20T17:52:17.968Z",
+      "2026-03-17T17:52:17.968Z",
+      "2026-04-03T17:52:17.968Z",
+      "2026-04-15T17:52:17.968Z",
+      "2026-05-03T17:52:17.968Z",
+      "2026-05-22T17:52:17.968Z",
+      "2026-05-24T17:52:17.968Z",
+      "2026-05-31T17:52:17.968Z",
+      "2026-06-03T17:52:17.968Z",
+      "2026-06-05T17:52:17.968Z",
+      "2026-06-23T17:52:17.968Z",
+      "2026-06-28T17:52:17.968Z",
+      "2026-07-13T17:52:17.968Z",
+      "2026-07-31T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "71c23718-1e87-4231-b419-dc8c8e296586",
+    "name": "Slim Black Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 6,
+    "silhouette": "Slim",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-28T17:52:17.968Z",
+      "2026-05-16T17:52:17.968Z",
+      "2026-06-07T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "0e7380ab-6d4f-4881-b960-c37624daf6dd",
+    "name": "Boxy Burgundy Shorts",
+    "category": "Bottom",
+    "subCategory": "Shorts",
+    "dominantColors": [
+      "Burgundy",
+      "Black"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 2,
+    "silhouette": "Boxy",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-02-28T17:52:17.968Z",
+      "2026-04-11T17:52:17.968Z",
+      "2026-04-29T17:52:17.968Z",
+      "2026-05-12T17:52:17.968Z",
+      "2026-07-13T17:52:17.968Z",
+      "2026-07-14T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "a6659287-8ded-4d32-a78f-a6bd28b3e954",
+    "name": "Oversized Tan Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Tan"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 3,
+    "silhouette": "Oversized",
+    "texture": "Cotton",
+    "usageHistory": []
+  },
+  {
+    "id": "5b99d90a-67a3-408e-b6b1-8c1c4e7da2eb",
+    "name": "Tailored Beige Joggers",
+    "category": "Bottom",
+    "subCategory": "Joggers",
+    "dominantColors": [
+      "Beige"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Suede",
+    "usageHistory": [
+      "2026-02-12T17:52:17.968Z",
+      "2026-02-15T17:52:17.968Z",
+      "2026-02-22T17:52:17.968Z",
+      "2026-03-14T17:52:17.968Z",
+      "2026-03-23T17:52:17.968Z",
+      "2026-04-04T17:52:17.968Z",
+      "2026-04-07T17:52:17.968Z",
+      "2026-04-14T17:52:17.968Z",
+      "2026-04-17T17:52:17.968Z",
+      "2026-05-05T17:52:17.968Z",
+      "2026-05-19T17:52:17.968Z",
+      "2026-07-28T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "06d0a27b-3419-473d-a41c-6d8bb61bbca3",
+    "name": "Slim Charcoal Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Charcoal"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 2,
+    "silhouette": "Slim",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-05-08T17:52:17.968Z",
+      "2026-05-30T17:52:17.968Z",
+      "2026-07-02T17:52:17.968Z",
+      "2026-07-23T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "a77b1ef9-3985-4ec9-8979-03a1fd9d4bcd",
+    "name": "Slim Burgundy Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Burgundy"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 7,
+    "silhouette": "Slim",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-07-09T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "eb547a60-5b25-4e4d-88c7-dcb81b45f5e1",
+    "name": "Slim Ivory Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Ivory",
+      "Cream"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 3,
+    "silhouette": "Slim",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-03-22T17:52:17.968Z",
+      "2026-04-10T17:52:17.968Z",
+      "2026-05-25T17:52:17.968Z",
+      "2026-06-21T17:52:17.968Z",
+      "2026-07-13T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "c4ef24d8-cee4-4576-a6c7-807bee78c1aa",
+    "name": "Oversized Black Chinos",
+    "category": "Bottom",
+    "subCategory": "Chinos",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 7,
+    "silhouette": "Oversized",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-15T17:52:17.968Z",
+      "2026-02-27T17:52:17.968Z",
+      "2026-03-27T17:52:17.968Z",
+      "2026-03-27T17:52:17.968Z",
+      "2026-04-10T17:52:17.968Z",
+      "2026-04-16T17:52:17.968Z",
+      "2026-04-28T17:52:17.968Z",
+      "2026-05-06T17:52:17.968Z",
+      "2026-05-20T17:52:17.968Z",
+      "2026-05-21T17:52:17.968Z",
+      "2026-06-04T17:52:17.968Z",
+      "2026-06-10T17:52:17.968Z",
+      "2026-06-16T17:52:17.968Z",
+      "2026-07-30T17:52:17.968Z",
+      "2026-08-02T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "57f9ca64-e4bd-49f1-b8fc-9047f0fa3e14",
+    "name": "Boxy Burgundy Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Burgundy"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 4,
+    "silhouette": "Boxy",
+    "texture": "Linen",
+    "usageHistory": []
+  },
+  {
+    "id": "b3bfd49e-00b4-419b-b6fa-0c600fb73cbc",
+    "name": "Tailored Ivory Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Ivory",
+      "Burgundy"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 2,
+    "silhouette": "Tailored",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-05-26T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "834ffa80-b76d-41e8-a447-f790bc8e8e13",
+    "name": "Boxy White Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "White",
+      "Cream"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 7,
+    "silhouette": "Boxy",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-06-29T17:52:17.968Z",
+      "2026-07-26T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "b3de2442-5a80-4f1a-9e30-3586793a396c",
+    "name": "Tailored Charcoal Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Charcoal"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 6,
+    "silhouette": "Tailored",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-14T17:52:17.968Z",
+      "2026-02-15T17:52:17.968Z",
+      "2026-02-27T17:52:17.968Z",
+      "2026-03-03T17:52:17.968Z",
+      "2026-03-25T17:52:17.968Z",
+      "2026-03-31T17:52:17.968Z",
+      "2026-04-24T17:52:17.968Z",
+      "2026-05-01T17:52:17.968Z",
+      "2026-05-04T17:52:17.968Z",
+      "2026-05-23T17:52:17.968Z",
+      "2026-06-06T17:52:17.968Z",
+      "2026-06-24T17:52:17.968Z",
+      "2026-07-14T17:52:17.968Z",
+      "2026-07-30T17:52:17.968Z",
+      "2026-08-02T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "886d64da-5ec5-4960-bcee-1bb95f503336",
+    "name": "Tailored Tan Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Tan",
+      "Olive"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 3,
+    "silhouette": "Tailored",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-05-12T17:52:17.968Z",
+      "2026-06-04T17:52:17.968Z",
+      "2026-06-07T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "bf344173-874b-46f1-b633-9a2908baecbf",
+    "name": "Tailored Camel Trousers",
+    "category": "Bottom",
+    "subCategory": "Trousers",
+    "dominantColors": [
+      "Camel"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 2,
+    "silhouette": "Tailored",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-03-08T17:52:17.968Z",
+      "2026-03-29T17:52:17.968Z",
+      "2026-04-06T17:52:17.968Z",
+      "2026-04-11T17:52:17.968Z",
+      "2026-04-11T17:52:17.968Z",
+      "2026-04-23T17:52:17.968Z",
+      "2026-05-12T17:52:17.968Z",
+      "2026-05-15T17:52:17.968Z",
+      "2026-05-29T17:52:17.968Z",
+      "2026-05-31T17:52:17.968Z",
+      "2026-07-03T17:52:17.968Z"
+    ]
+  },
+  {
+    "id": "173b8e4e-e993-4107-8e7e-c1f761998569",
+    "name": "A-Line Beige Skirt",
+    "category": "Bottom",
+    "subCategory": "Skirt",
+    "dominantColors": [
+      "Beige",
+      "Ivory"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 2,
+    "silhouette": "A-Line",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-03-01T17:52:17.969Z",
+      "2026-03-24T17:52:17.969Z",
+      "2026-05-16T17:52:17.969Z",
+      "2026-05-17T17:52:17.969Z",
+      "2026-06-29T17:52:17.969Z",
+      "2026-07-06T17:52:17.969Z",
+      "2026-07-26T17:52:17.969Z",
+      "2026-07-27T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "da258e46-9579-429a-8f95-842537ee0cf5",
+    "name": "Slim Burgundy Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Burgundy",
+      "Rust"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 6,
+    "silhouette": "Slim",
+    "texture": "Suede",
+    "usageHistory": [
+      "2026-02-04T17:52:17.969Z",
+      "2026-02-16T17:52:17.969Z",
+      "2026-02-24T17:52:17.969Z",
+      "2026-03-23T17:52:17.969Z",
+      "2026-05-07T17:52:17.969Z",
+      "2026-05-23T17:52:17.969Z",
+      "2026-05-29T17:52:17.969Z",
+      "2026-05-30T17:52:17.969Z",
+      "2026-06-15T17:52:17.969Z",
+      "2026-06-22T17:52:17.969Z",
+      "2026-06-28T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "4d0b57be-1c12-46e7-a384-7a62c460ae0b",
+    "name": "Oversized Black Blazer",
+    "category": "Outerwear",
+    "subCategory": "Blazer",
+    "dominantColors": [
+      "Black",
+      "Tan"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 2,
+    "silhouette": "Oversized",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-05-10T17:52:17.969Z",
+      "2026-06-13T17:52:17.969Z",
+      "2026-06-29T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "d35abefd-0a2b-429c-b9b0-983b2d2c76b1",
+    "name": "Tailored Navy Jacket",
+    "category": "Outerwear",
+    "subCategory": "Jacket",
+    "dominantColors": [
+      "Navy"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 5,
+    "silhouette": "Tailored",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-02-08T17:52:17.969Z",
+      "2026-02-23T17:52:17.969Z",
+      "2026-04-27T17:52:17.969Z",
+      "2026-05-03T17:52:17.969Z",
+      "2026-05-04T17:52:17.969Z",
+      "2026-06-27T17:52:17.969Z",
+      "2026-07-07T17:52:17.969Z",
+      "2026-07-11T17:52:17.969Z",
+      "2026-07-31T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "7b95cea6-b25a-4d62-a062-5c894ae145be",
+    "name": "Tailored Ivory Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Ivory"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 9,
+    "silhouette": "Tailored",
+    "texture": "Silk",
+    "usageHistory": []
+  },
+  {
+    "id": "dc1be2a6-0854-403c-81d7-fa53d66dcfdc",
+    "name": "Tailored Grey Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Grey",
+      "Burgundy"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 9,
+    "silhouette": "Tailored",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-05T17:52:17.969Z",
+      "2026-02-28T17:52:17.969Z",
+      "2026-03-03T17:52:17.969Z",
+      "2026-03-09T17:52:17.969Z",
+      "2026-04-30T17:52:17.969Z",
+      "2026-05-03T17:52:17.969Z",
+      "2026-05-30T17:52:17.969Z",
+      "2026-07-22T17:52:17.969Z",
+      "2026-08-02T17:52:17.969Z",
+      "2026-08-02T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "77b3918a-0c8e-4bb6-b593-0ca22c43ae62",
+    "name": "Tailored Grey Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Grey",
+      "Olive"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 8,
+    "silhouette": "Tailored",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-03-07T17:52:17.969Z",
+      "2026-04-08T17:52:17.969Z",
+      "2026-04-09T17:52:17.969Z",
+      "2026-05-06T17:52:17.969Z",
+      "2026-05-19T17:52:17.969Z",
+      "2026-05-21T17:52:17.969Z",
+      "2026-07-18T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "d71d6592-4c42-4c25-9e02-0542d1bb7853",
+    "name": "Tailored Beige Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Beige"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 1,
+    "silhouette": "Tailored",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-02-10T17:52:17.969Z",
+      "2026-02-16T17:52:17.969Z",
+      "2026-03-19T17:52:17.969Z",
+      "2026-03-23T17:52:17.969Z",
+      "2026-04-03T17:52:17.969Z",
+      "2026-05-02T17:52:17.969Z",
+      "2026-05-23T17:52:17.969Z",
+      "2026-06-04T17:52:17.969Z",
+      "2026-06-22T17:52:17.969Z",
+      "2026-06-24T17:52:17.969Z",
+      "2026-06-27T17:52:17.969Z"
+    ]
+  },
+  {
+    "id": "45ebdfca-1c8c-451b-ad46-a0cc61e5fcd9",
+    "name": "Boxy White Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "White",
+      "Beige"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 8,
+    "silhouette": "Boxy",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-04-01T17:52:17.970Z",
+      "2026-04-04T17:52:17.970Z",
+      "2026-04-10T17:52:17.970Z",
+      "2026-04-19T17:52:17.970Z",
+      "2026-04-25T17:52:17.970Z",
+      "2026-05-13T17:52:17.970Z",
+      "2026-06-26T17:52:17.970Z"
+    ]
+  },
+  {
+    "id": "faf9d824-cee0-475c-a004-bddd4d78c88f",
+    "name": "A-Line Tan Blazer",
+    "category": "Outerwear",
+    "subCategory": "Blazer",
+    "dominantColors": [
+      "Tan",
+      "Charcoal"
+    ],
+    "formalityScore": 5,
+    "warmthRating": 8,
+    "silhouette": "A-Line",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-04-02T17:52:17.970Z",
+      "2026-04-06T17:52:17.970Z",
+      "2026-05-17T17:52:17.970Z",
+      "2026-05-27T17:52:17.970Z",
+      "2026-05-28T17:52:17.970Z",
+      "2026-07-10T17:52:17.970Z",
+      "2026-07-10T17:52:17.970Z"
+    ]
+  },
+  {
+    "id": "b8e7618e-ff09-460a-a1e0-691b10cc1d82",
+    "name": "Tailored Black Parka",
+    "category": "Outerwear",
+    "subCategory": "Parka",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-02-08T17:52:17.970Z",
+      "2026-02-13T17:52:17.970Z",
+      "2026-03-05T17:52:17.970Z",
+      "2026-04-20T17:52:17.970Z",
+      "2026-04-23T17:52:17.970Z",
+      "2026-05-13T17:52:17.970Z",
+      "2026-05-19T17:52:17.970Z",
+      "2026-05-31T17:52:17.970Z",
+      "2026-06-05T17:52:17.970Z",
+      "2026-06-25T17:52:17.970Z",
+      "2026-07-07T17:52:17.970Z",
+      "2026-07-20T17:52:17.970Z",
+      "2026-07-27T17:52:17.970Z"
+    ]
+  },
+  {
+    "id": "c68fde61-bdc5-4c38-9c66-863dff8b62c4",
+    "name": "Tailored Denim Blue Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Denim Blue"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Denim",
+    "usageHistory": [
+      "2026-02-05T17:52:17.970Z",
+      "2026-03-28T17:52:17.970Z",
+      "2026-05-14T17:52:17.970Z",
+      "2026-06-12T17:52:17.970Z",
+      "2026-06-12T17:52:17.970Z",
+      "2026-06-13T17:52:17.970Z",
+      "2026-07-05T17:52:17.970Z"
+    ]
+  },
+  {
+    "id": "e02683d6-01cc-43b0-a15b-9aa61e286e94",
+    "name": "Boxy Charcoal Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Charcoal",
+      "White"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 2,
+    "silhouette": "Boxy",
+    "texture": "Denim",
+    "usageHistory": []
+  },
+  {
+    "id": "34eded5c-d5f1-4f94-b2ca-25cdfc1b8d23",
+    "name": "Oversized Ivory Blazer",
+    "category": "Outerwear",
+    "subCategory": "Blazer",
+    "dominantColors": [
+      "Ivory",
+      "Sage"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 5,
+    "silhouette": "Oversized",
+    "texture": "Cashmere",
+    "usageHistory": [
+      "2026-02-05T17:52:17.970Z",
+      "2026-02-23T17:52:17.970Z",
+      "2026-02-28T17:52:17.970Z",
+      "2026-03-12T17:52:17.970Z",
+      "2026-03-15T17:52:17.970Z",
+      "2026-03-19T17:52:17.970Z",
+      "2026-03-21T17:52:17.970Z",
+      "2026-05-28T17:52:17.970Z",
+      "2026-06-21T17:52:17.970Z"
+    ]
+  },
+  {
+    "id": "b5b0862b-4150-4aff-8890-ba9eaf036a05",
+    "name": "Tailored Navy Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Navy",
+      "Camel"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Satin",
+    "usageHistory": []
+  },
+  {
+    "id": "d58b69bf-8819-4d0d-baa4-c2dfe6dc759e",
+    "name": "Slim Denim Blue Jacket",
+    "category": "Outerwear",
+    "subCategory": "Jacket",
+    "dominantColors": [
+      "Denim Blue"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 7,
+    "silhouette": "Slim",
+    "texture": "Wool",
+    "usageHistory": []
+  },
+  {
+    "id": "e3c651a7-9450-4171-ba31-8247cd754356",
+    "name": "A-Line Denim Blue Parka",
+    "category": "Outerwear",
+    "subCategory": "Parka",
+    "dominantColors": [
+      "Denim Blue"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 2,
+    "silhouette": "A-Line",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-24T17:52:17.971Z",
+      "2026-06-25T17:52:17.971Z",
+      "2026-07-02T17:52:17.971Z",
+      "2026-07-20T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "f53ab637-55a3-4e70-a8fa-0d7a96b29e65",
+    "name": "Slim Olive Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Olive",
+      "Tan"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 9,
+    "silhouette": "Slim",
+    "texture": "Satin",
+    "usageHistory": []
+  },
+  {
+    "id": "e72b0eb5-2798-4f13-9876-04fcdf340774",
+    "name": "Oversized Burgundy Jacket",
+    "category": "Outerwear",
+    "subCategory": "Jacket",
+    "dominantColors": [
+      "Burgundy"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 4,
+    "silhouette": "Oversized",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-26T17:52:17.971Z",
+      "2026-03-04T17:52:17.971Z",
+      "2026-04-07T17:52:17.971Z",
+      "2026-04-20T17:52:17.971Z",
+      "2026-04-21T17:52:17.971Z",
+      "2026-04-26T17:52:17.971Z",
+      "2026-04-29T17:52:17.971Z",
+      "2026-05-04T17:52:17.971Z",
+      "2026-05-10T17:52:17.971Z",
+      "2026-05-15T17:52:17.971Z",
+      "2026-05-25T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "9855d8d8-03a4-4bdf-9a7d-b2497feb1732",
+    "name": "Slim Beige Parka",
+    "category": "Outerwear",
+    "subCategory": "Parka",
+    "dominantColors": [
+      "Beige",
+      "Tan"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 8,
+    "silhouette": "Slim",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-03-25T17:52:17.971Z",
+      "2026-04-15T17:52:17.971Z",
+      "2026-05-26T17:52:17.971Z",
+      "2026-06-15T17:52:17.971Z",
+      "2026-06-24T17:52:17.971Z",
+      "2026-07-14T17:52:17.971Z",
+      "2026-07-26T17:52:17.971Z",
+      "2026-07-26T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "3250bd0e-8eb1-4dfc-aca7-f5b7ce8a2d16",
+    "name": "Tailored Black Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 7,
+    "warmthRating": 9,
+    "silhouette": "Tailored",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-02-13T17:52:17.971Z",
+      "2026-02-22T17:52:17.971Z",
+      "2026-03-08T17:52:17.971Z",
+      "2026-04-09T17:52:17.971Z",
+      "2026-04-20T17:52:17.971Z",
+      "2026-05-03T17:52:17.971Z",
+      "2026-05-11T17:52:17.971Z",
+      "2026-05-23T17:52:17.971Z",
+      "2026-06-04T17:52:17.971Z",
+      "2026-07-01T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "c532d6d6-8567-4f79-a9f4-79004d80bbf8",
+    "name": "Tailored Navy Trench Coat",
+    "category": "Outerwear",
+    "subCategory": "Trench Coat",
+    "dominantColors": [
+      "Navy",
+      "White"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 6,
+    "silhouette": "Tailored",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-10T17:52:17.971Z",
+      "2026-02-11T17:52:17.971Z",
+      "2026-03-03T17:52:17.971Z",
+      "2026-03-16T17:52:17.971Z",
+      "2026-03-17T17:52:17.971Z",
+      "2026-04-27T17:52:17.971Z",
+      "2026-06-02T17:52:17.971Z",
+      "2026-06-09T17:52:17.971Z",
+      "2026-06-10T17:52:17.971Z",
+      "2026-06-13T17:52:17.971Z",
+      "2026-07-17T17:52:17.971Z",
+      "2026-07-23T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "45ccca60-f2e3-4d59-b534-083fec294c62",
+    "name": "Slim Grey Blazer",
+    "category": "Outerwear",
+    "subCategory": "Blazer",
+    "dominantColors": [
+      "Grey"
+    ],
+    "formalityScore": 1,
+    "warmthRating": 1,
+    "silhouette": "Slim",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-02-05T17:52:17.971Z",
+      "2026-02-23T17:52:17.971Z",
+      "2026-02-27T17:52:17.971Z",
+      "2026-03-07T17:52:17.971Z",
+      "2026-03-15T17:52:17.971Z",
+      "2026-03-18T17:52:17.971Z",
+      "2026-03-23T17:52:17.971Z",
+      "2026-04-28T17:52:17.971Z",
+      "2026-05-02T17:52:17.971Z",
+      "2026-05-24T17:52:17.971Z",
+      "2026-06-26T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "5a9a1556-a5e9-40af-9c50-93fd70cc01e8",
+    "name": "Tailored Charcoal Blazer",
+    "category": "Outerwear",
+    "subCategory": "Blazer",
+    "dominantColors": [
+      "Charcoal"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 2,
+    "silhouette": "Tailored",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-03-08T17:52:17.971Z",
+      "2026-04-20T17:52:17.971Z",
+      "2026-04-26T17:52:17.971Z",
+      "2026-05-12T17:52:17.971Z",
+      "2026-06-02T17:52:17.971Z"
+    ]
+  },
+  {
+    "id": "10d9841a-4582-4f61-b0d0-e93e4ef4d15a",
+    "name": "Tailored Burgundy Parka",
+    "category": "Outerwear",
+    "subCategory": "Parka",
+    "dominantColors": [
+      "Burgundy"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 1,
+    "silhouette": "Tailored",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-02-15T17:52:17.972Z",
+      "2026-03-27T17:52:17.972Z",
+      "2026-04-09T17:52:17.972Z",
+      "2026-04-14T17:52:17.972Z",
+      "2026-04-20T17:52:17.972Z",
+      "2026-04-25T17:52:17.972Z",
+      "2026-05-31T17:52:17.972Z",
+      "2026-06-13T17:52:17.972Z",
+      "2026-07-17T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "58f51c84-2a77-41fa-811c-9435fe34f1d5",
+    "name": "A-Line Black Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 6,
+    "silhouette": "A-Line",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-02-18T17:52:17.972Z",
+      "2026-04-21T17:52:17.972Z",
+      "2026-05-01T17:52:17.972Z",
+      "2026-06-13T17:52:17.972Z",
+      "2026-06-18T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "489cb8ad-089a-4529-9b61-87a473c0fa48",
+    "name": "Oversized Charcoal Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Charcoal",
+      "Ivory"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 9,
+    "silhouette": "Oversized",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-02-05T17:52:17.972Z",
+      "2026-03-09T17:52:17.972Z",
+      "2026-03-15T17:52:17.972Z",
+      "2026-03-22T17:52:17.972Z",
+      "2026-03-23T17:52:17.972Z",
+      "2026-03-27T17:52:17.972Z",
+      "2026-04-26T17:52:17.972Z",
+      "2026-05-26T17:52:17.972Z",
+      "2026-06-04T17:52:17.972Z",
+      "2026-06-18T17:52:17.972Z",
+      "2026-06-30T17:52:17.972Z",
+      "2026-07-02T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "d67cd87d-769e-4dd7-a9e4-87c071d8f0c9",
+    "name": "A-Line Beige Cardigan",
+    "category": "Outerwear",
+    "subCategory": "Cardigan",
+    "dominantColors": [
+      "Beige",
+      "Sage"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 7,
+    "silhouette": "A-Line",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-13T17:52:17.972Z",
+      "2026-02-18T17:52:17.972Z",
+      "2026-03-29T17:52:17.972Z",
+      "2026-06-04T17:52:17.972Z",
+      "2026-07-15T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "9c93c55f-6a45-4757-93bd-3728ddf7fc78",
+    "name": "Boxy Black Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Black",
+      "White"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 1,
+    "silhouette": "Boxy",
+    "texture": "Denim",
+    "usageHistory": []
+  },
+  {
+    "id": "234c8dbc-6c9e-45a2-a5a9-12c5241536da",
+    "name": "A-Line Olive Parka",
+    "category": "Outerwear",
+    "subCategory": "Parka",
+    "dominantColors": [
+      "Olive"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 9,
+    "silhouette": "A-Line",
+    "texture": "Satin",
+    "usageHistory": [
+      "2026-03-07T17:52:17.972Z",
+      "2026-07-11T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "09f6bd28-a206-4d81-b26d-12b14500ca3d",
+    "name": "Tailored Black Coat",
+    "category": "Outerwear",
+    "subCategory": "Coat",
+    "dominantColors": [
+      "Black"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Satin",
+    "usageHistory": [
+      "2026-02-08T17:52:17.972Z",
+      "2026-03-01T17:52:17.972Z",
+      "2026-03-11T17:52:17.972Z",
+      "2026-04-28T17:52:17.972Z",
+      "2026-05-09T17:52:17.972Z",
+      "2026-05-17T17:52:17.972Z",
+      "2026-05-27T17:52:17.972Z",
+      "2026-06-06T17:52:17.972Z",
+      "2026-06-09T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "36cb4500-1912-4047-b629-44c6b70f9c7f",
+    "name": "A-Line Tan Boots",
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "dominantColors": [
+      "Tan"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 8,
+    "silhouette": "A-Line",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-20T17:52:17.972Z",
+      "2026-02-21T17:52:17.972Z",
+      "2026-03-03T17:52:17.972Z",
+      "2026-03-17T17:52:17.972Z",
+      "2026-04-15T17:52:17.972Z",
+      "2026-05-17T17:52:17.972Z",
+      "2026-06-08T17:52:17.972Z",
+      "2026-06-12T17:52:17.972Z",
+      "2026-06-19T17:52:17.972Z",
+      "2026-07-21T17:52:17.972Z",
+      "2026-07-24T17:52:17.972Z",
+      "2026-07-28T17:52:17.972Z",
+      "2026-07-30T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "3bb89726-12b2-4ca5-965d-6be62bd912f0",
+    "name": "Tailored Olive Oxfords",
+    "category": "Footwear",
+    "subCategory": "Oxfords",
+    "dominantColors": [
+      "Olive",
+      "Beige"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 1,
+    "silhouette": "Tailored",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-28T17:52:17.972Z",
+      "2026-04-04T17:52:17.972Z",
+      "2026-04-07T17:52:17.972Z",
+      "2026-04-12T17:52:17.972Z",
+      "2026-05-05T17:52:17.972Z",
+      "2026-05-06T17:52:17.972Z",
+      "2026-05-08T17:52:17.972Z",
+      "2026-05-10T17:52:17.972Z",
+      "2026-05-11T17:52:17.972Z",
+      "2026-05-28T17:52:17.972Z",
+      "2026-07-12T17:52:17.972Z",
+      "2026-07-18T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "7f2174ba-710e-45f4-9322-4b4b50b95a2f",
+    "name": "Tailored Black Oxfords",
+    "category": "Footwear",
+    "subCategory": "Oxfords",
+    "dominantColors": [
+      "Black",
+      "Tan"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 1,
+    "silhouette": "Tailored",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-03-03T17:52:17.972Z",
+      "2026-03-30T17:52:17.972Z",
+      "2026-05-26T17:52:17.972Z",
+      "2026-05-27T17:52:17.972Z",
+      "2026-05-31T17:52:17.972Z",
+      "2026-07-29T17:52:17.972Z",
+      "2026-08-02T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "001685ef-8a99-4d6d-8c99-9ce1f0fdc422",
+    "name": "Tailored Olive Boots",
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "dominantColors": [
+      "Olive",
+      "Beige"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 2,
+    "silhouette": "Tailored",
+    "texture": "Denim",
+    "usageHistory": [
+      "2026-02-05T17:52:17.972Z",
+      "2026-02-11T17:52:17.972Z",
+      "2026-02-18T17:52:17.972Z",
+      "2026-03-12T17:52:17.972Z",
+      "2026-03-13T17:52:17.972Z",
+      "2026-03-15T17:52:17.972Z",
+      "2026-03-20T17:52:17.972Z",
+      "2026-03-30T17:52:17.972Z",
+      "2026-04-04T17:52:17.972Z",
+      "2026-06-08T17:52:17.972Z",
+      "2026-06-13T17:52:17.972Z",
+      "2026-06-13T17:52:17.972Z",
+      "2026-06-23T17:52:17.972Z",
+      "2026-07-12T17:52:17.972Z",
+      "2026-07-12T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "16b7d2fe-b3fb-4e1e-b211-2e4cfd7c4e39",
+    "name": "Boxy Tan Boots",
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "dominantColors": [
+      "Tan"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 4,
+    "silhouette": "Boxy",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-03-17T17:52:17.972Z",
+      "2026-03-21T17:52:17.972Z",
+      "2026-04-11T17:52:17.972Z",
+      "2026-04-16T17:52:17.972Z",
+      "2026-04-22T17:52:17.972Z",
+      "2026-05-12T17:52:17.972Z",
+      "2026-05-12T17:52:17.972Z",
+      "2026-05-31T17:52:17.972Z",
+      "2026-06-03T17:52:17.972Z",
+      "2026-06-04T17:52:17.972Z",
+      "2026-07-26T17:52:17.972Z"
+    ]
+  },
+  {
+    "id": "81eb721b-5655-41d1-881e-d1f2b8474067",
+    "name": "Slim Black Oxfords",
+    "category": "Footwear",
+    "subCategory": "Oxfords",
+    "dominantColors": [
+      "Black",
+      "White"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 9,
+    "silhouette": "Slim",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-02-07T17:52:17.973Z",
+      "2026-02-09T17:52:17.973Z",
+      "2026-02-11T17:52:17.973Z",
+      "2026-02-16T17:52:17.973Z",
+      "2026-02-23T17:52:17.973Z",
+      "2026-02-25T17:52:17.973Z",
+      "2026-02-27T17:52:17.973Z",
+      "2026-03-05T17:52:17.973Z",
+      "2026-03-07T17:52:17.973Z",
+      "2026-03-08T17:52:17.973Z",
+      "2026-04-02T17:52:17.973Z",
+      "2026-04-22T17:52:17.973Z",
+      "2026-05-14T17:52:17.973Z",
+      "2026-06-30T17:52:17.973Z",
+      "2026-07-25T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "403f56d0-b7e1-4a84-9924-6f323df11983",
+    "name": "Boxy White Loafers",
+    "category": "Footwear",
+    "subCategory": "Loafers",
+    "dominantColors": [
+      "White"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 6,
+    "silhouette": "Boxy",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-04-22T17:52:17.973Z",
+      "2026-05-26T17:52:17.973Z",
+      "2026-05-28T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "6765e0d4-6287-4072-897c-dd454a71963e",
+    "name": "Boxy Sage Loafers",
+    "category": "Footwear",
+    "subCategory": "Loafers",
+    "dominantColors": [
+      "Sage"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 10,
+    "silhouette": "Boxy",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-06T17:52:17.973Z",
+      "2026-07-06T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "78b16fa7-5c0e-43a8-a954-b98f909e4c27",
+    "name": "Slim Cream Sandals",
+    "category": "Footwear",
+    "subCategory": "Sandals",
+    "dominantColors": [
+      "Cream"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 3,
+    "silhouette": "Slim",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-17T17:52:17.973Z",
+      "2026-04-24T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "d699add6-6563-4cbf-9015-60d746521ec8",
+    "name": "Boxy Cream Heels",
+    "category": "Footwear",
+    "subCategory": "Heels",
+    "dominantColors": [
+      "Cream"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 8,
+    "silhouette": "Boxy",
+    "texture": "Satin",
+    "usageHistory": [
+      "2026-02-17T17:52:17.973Z",
+      "2026-03-14T17:52:17.973Z",
+      "2026-03-15T17:52:17.973Z",
+      "2026-04-11T17:52:17.973Z",
+      "2026-05-11T17:52:17.973Z",
+      "2026-05-24T17:52:17.973Z",
+      "2026-06-29T17:52:17.973Z",
+      "2026-07-14T17:52:17.973Z",
+      "2026-07-17T17:52:17.973Z",
+      "2026-07-17T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "af4d2bf7-6129-4327-9116-2b154253ee00",
+    "name": "Boxy Black Sneakers",
+    "category": "Footwear",
+    "subCategory": "Sneakers",
+    "dominantColors": [
+      "Black",
+      "Denim Blue"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 1,
+    "silhouette": "Boxy",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-10T17:52:17.973Z",
+      "2026-02-10T17:52:17.973Z",
+      "2026-03-31T17:52:17.973Z",
+      "2026-04-17T17:52:17.973Z",
+      "2026-04-18T17:52:17.973Z",
+      "2026-04-21T17:52:17.973Z",
+      "2026-05-06T17:52:17.973Z",
+      "2026-05-11T17:52:17.973Z",
+      "2026-05-17T17:52:17.973Z",
+      "2026-06-05T17:52:17.973Z",
+      "2026-06-12T17:52:17.973Z",
+      "2026-06-25T17:52:17.973Z",
+      "2026-07-23T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "79a446d7-ad51-424b-83ff-0e47350bd837",
+    "name": "A-Line Navy Sandals",
+    "category": "Footwear",
+    "subCategory": "Sandals",
+    "dominantColors": [
+      "Navy"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 7,
+    "silhouette": "A-Line",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-03-16T17:52:17.973Z",
+      "2026-03-16T17:52:17.973Z",
+      "2026-03-18T17:52:17.973Z",
+      "2026-04-05T17:52:17.973Z",
+      "2026-04-09T17:52:17.973Z",
+      "2026-04-23T17:52:17.973Z",
+      "2026-05-25T17:52:17.973Z",
+      "2026-05-27T17:52:17.973Z",
+      "2026-06-04T17:52:17.973Z",
+      "2026-06-15T17:52:17.973Z",
+      "2026-06-22T17:52:17.973Z",
+      "2026-06-29T17:52:17.973Z",
+      "2026-07-10T17:52:17.973Z",
+      "2026-07-20T17:52:17.973Z",
+      "2026-08-01T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "c35ed3f9-6ff4-4eb0-a5ac-16396804abfa",
+    "name": "A-Line Olive Sandals",
+    "category": "Footwear",
+    "subCategory": "Sandals",
+    "dominantColors": [
+      "Olive",
+      "Charcoal"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 9,
+    "silhouette": "A-Line",
+    "texture": "Wool",
+    "usageHistory": [
+      "2026-02-11T17:52:17.973Z",
+      "2026-03-03T17:52:17.973Z",
+      "2026-03-25T17:52:17.973Z",
+      "2026-04-21T17:52:17.973Z",
+      "2026-05-12T17:52:17.973Z",
+      "2026-05-16T17:52:17.973Z",
+      "2026-05-30T17:52:17.973Z",
+      "2026-07-08T17:52:17.973Z",
+      "2026-07-09T17:52:17.973Z",
+      "2026-07-10T17:52:17.973Z",
+      "2026-08-02T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "95fde3b0-fc65-4abc-a4bc-b40050ad552b",
+    "name": "Tailored Ivory Sneakers",
+    "category": "Footwear",
+    "subCategory": "Sneakers",
+    "dominantColors": [
+      "Ivory"
+    ],
+    "formalityScore": 5,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-21T17:52:17.973Z",
+      "2026-03-13T17:52:17.973Z",
+      "2026-04-14T17:52:17.973Z",
+      "2026-04-17T17:52:17.973Z",
+      "2026-04-23T17:52:17.973Z",
+      "2026-04-24T17:52:17.973Z",
+      "2026-05-26T17:52:17.973Z",
+      "2026-06-03T17:52:17.973Z",
+      "2026-06-11T17:52:17.973Z",
+      "2026-06-21T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "39bb16fd-9d68-464f-8171-7042e58d3479",
+    "name": "Slim Charcoal Heels",
+    "category": "Footwear",
+    "subCategory": "Heels",
+    "dominantColors": [
+      "Charcoal",
+      "Cream"
+    ],
+    "formalityScore": 5,
+    "warmthRating": 2,
+    "silhouette": "Slim",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-20T17:52:17.973Z",
+      "2026-02-22T17:52:17.973Z",
+      "2026-03-16T17:52:17.973Z",
+      "2026-04-30T17:52:17.973Z",
+      "2026-05-09T17:52:17.973Z",
+      "2026-05-27T17:52:17.973Z",
+      "2026-06-04T17:52:17.973Z",
+      "2026-06-15T17:52:17.973Z",
+      "2026-06-17T17:52:17.973Z",
+      "2026-06-20T17:52:17.973Z",
+      "2026-07-09T17:52:17.973Z",
+      "2026-07-14T17:52:17.973Z",
+      "2026-08-02T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "7e5cfb06-68c5-48bb-92e6-eb02168641b6",
+    "name": "Oversized Navy Loafers",
+    "category": "Footwear",
+    "subCategory": "Loafers",
+    "dominantColors": [
+      "Navy"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 4,
+    "silhouette": "Oversized",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-02-13T17:52:17.973Z",
+      "2026-02-16T17:52:17.973Z",
+      "2026-03-02T17:52:17.973Z",
+      "2026-03-05T17:52:17.973Z",
+      "2026-03-09T17:52:17.973Z",
+      "2026-04-04T17:52:17.973Z",
+      "2026-05-13T17:52:17.973Z",
+      "2026-06-15T17:52:17.973Z",
+      "2026-06-15T17:52:17.973Z",
+      "2026-06-15T17:52:17.973Z",
+      "2026-06-22T17:52:17.973Z",
+      "2026-06-23T17:52:17.973Z",
+      "2026-07-01T17:52:17.973Z",
+      "2026-07-29T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "56a25240-23ee-41ca-afca-25e2e8213aeb",
+    "name": "Boxy White Sneakers",
+    "category": "Footwear",
+    "subCategory": "Sneakers",
+    "dominantColors": [
+      "White"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 6,
+    "silhouette": "Boxy",
+    "texture": "Fleece",
+    "usageHistory": [
+      "2026-02-05T17:52:17.973Z",
+      "2026-02-15T17:52:17.973Z",
+      "2026-03-22T17:52:17.973Z",
+      "2026-03-28T17:52:17.973Z",
+      "2026-04-11T17:52:17.973Z",
+      "2026-04-18T17:52:17.973Z",
+      "2026-04-29T17:52:17.973Z",
+      "2026-05-14T17:52:17.973Z",
+      "2026-06-18T17:52:17.973Z",
+      "2026-06-24T17:52:17.973Z",
+      "2026-07-07T17:52:17.973Z",
+      "2026-07-14T17:52:17.973Z"
+    ]
+  },
+  {
+    "id": "3229be2d-11fe-4025-910a-8db51bcc564d",
+    "name": "Slim Burgundy Oxfords",
+    "category": "Footwear",
+    "subCategory": "Oxfords",
+    "dominantColors": [
+      "Burgundy",
+      "Black"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 10,
+    "silhouette": "Slim",
+    "texture": "Suede",
+    "usageHistory": [
+      "2026-02-06T17:52:17.974Z",
+      "2026-03-10T17:52:17.974Z",
+      "2026-03-12T17:52:17.974Z",
+      "2026-03-20T17:52:17.974Z",
+      "2026-04-01T17:52:17.974Z",
+      "2026-05-03T17:52:17.974Z",
+      "2026-05-17T17:52:17.974Z",
+      "2026-05-28T17:52:17.974Z",
+      "2026-06-08T17:52:17.974Z",
+      "2026-06-18T17:52:17.974Z",
+      "2026-06-25T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "dd3a2c7f-faf8-4611-951e-e4f58b949292",
+    "name": "A-Line Burgundy Boots",
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "dominantColors": [
+      "Burgundy"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 4,
+    "silhouette": "A-Line",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-03-01T17:52:17.974Z",
+      "2026-03-10T17:52:17.974Z",
+      "2026-03-17T17:52:17.974Z",
+      "2026-03-20T17:52:17.974Z",
+      "2026-03-24T17:52:17.974Z",
+      "2026-03-29T17:52:17.974Z",
+      "2026-04-01T17:52:17.974Z",
+      "2026-04-18T17:52:17.974Z",
+      "2026-05-06T17:52:17.974Z",
+      "2026-05-11T17:52:17.974Z",
+      "2026-05-29T17:52:17.974Z",
+      "2026-06-18T17:52:17.974Z",
+      "2026-06-29T17:52:17.974Z",
+      "2026-07-08T17:52:17.974Z",
+      "2026-08-02T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "9890b406-5668-4fee-9547-5936f3859d0b",
+    "name": "Oversized Navy Heels",
+    "category": "Footwear",
+    "subCategory": "Heels",
+    "dominantColors": [
+      "Navy"
+    ],
+    "formalityScore": 8,
+    "warmthRating": 7,
+    "silhouette": "Oversized",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-02-15T17:52:17.974Z",
+      "2026-03-06T17:52:17.974Z",
+      "2026-03-24T17:52:17.974Z",
+      "2026-04-09T17:52:17.974Z",
+      "2026-04-29T17:52:17.974Z",
+      "2026-04-30T17:52:17.974Z",
+      "2026-05-04T17:52:17.974Z",
+      "2026-05-07T17:52:17.974Z",
+      "2026-06-15T17:52:17.974Z",
+      "2026-06-21T17:52:17.974Z",
+      "2026-06-22T17:52:17.974Z",
+      "2026-07-06T17:52:17.974Z",
+      "2026-07-22T17:52:17.974Z",
+      "2026-07-24T17:52:17.974Z",
+      "2026-08-01T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "2c521d36-da48-40ed-8318-2aa61e1c3b18",
+    "name": "Boxy Grey Heels",
+    "category": "Footwear",
+    "subCategory": "Heels",
+    "dominantColors": [
+      "Grey",
+      "Black"
+    ],
+    "formalityScore": 4,
+    "warmthRating": 5,
+    "silhouette": "Boxy",
+    "texture": "Silk",
+    "usageHistory": [
+      "2026-03-31T17:52:17.974Z",
+      "2026-07-06T17:52:17.974Z",
+      "2026-07-21T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "d81a1ef3-c3b3-4a96-ae51-bc098aed4fe1",
+    "name": "Oversized Olive Heels",
+    "category": "Footwear",
+    "subCategory": "Heels",
+    "dominantColors": [
+      "Olive",
+      "Cream"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 6,
+    "silhouette": "Oversized",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-03-22T17:52:17.974Z",
+      "2026-04-11T17:52:17.974Z",
+      "2026-04-21T17:52:17.974Z",
+      "2026-05-19T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "e36d856e-296b-4937-92ab-3bc0933feafa",
+    "name": "Oversized Denim Blue Sandals",
+    "category": "Footwear",
+    "subCategory": "Sandals",
+    "dominantColors": [
+      "Denim Blue",
+      "Camel"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 1,
+    "silhouette": "Oversized",
+    "texture": "Satin",
+    "usageHistory": []
+  },
+  {
+    "id": "64d5d761-f190-473a-b8bf-642f0bfdfd58",
+    "name": "Tailored Navy Sandals",
+    "category": "Footwear",
+    "subCategory": "Sandals",
+    "dominantColors": [
+      "Navy"
+    ],
+    "formalityScore": 10,
+    "warmthRating": 4,
+    "silhouette": "Tailored",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-15T17:52:17.974Z",
+      "2026-03-09T17:52:17.974Z",
+      "2026-03-16T17:52:17.974Z",
+      "2026-03-16T17:52:17.974Z",
+      "2026-03-30T17:52:17.974Z",
+      "2026-04-24T17:52:17.974Z",
+      "2026-05-05T17:52:17.974Z",
+      "2026-05-06T17:52:17.974Z",
+      "2026-05-28T17:52:17.974Z",
+      "2026-06-04T17:52:17.974Z",
+      "2026-06-14T17:52:17.974Z",
+      "2026-06-16T17:52:17.974Z",
+      "2026-06-29T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "267da406-90a8-4d8b-af33-0b38fdd256b9",
+    "name": "Tailored Camel Loafers",
+    "category": "Footwear",
+    "subCategory": "Loafers",
+    "dominantColors": [
+      "Camel",
+      "Tan"
+    ],
+    "formalityScore": 3,
+    "warmthRating": 5,
+    "silhouette": "Tailored",
+    "texture": "Cotton",
+    "usageHistory": [
+      "2026-02-08T17:52:17.974Z",
+      "2026-02-23T17:52:17.974Z",
+      "2026-02-24T17:52:17.974Z",
+      "2026-03-13T17:52:17.974Z",
+      "2026-04-04T17:52:17.974Z",
+      "2026-04-18T17:52:17.974Z",
+      "2026-05-07T17:52:17.974Z",
+      "2026-06-25T17:52:17.974Z",
+      "2026-07-02T17:52:17.974Z",
+      "2026-07-13T17:52:17.974Z",
+      "2026-07-21T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "efb117ca-4f51-40c9-8747-fca82fe42d2d",
+    "name": "Boxy Rust Boots",
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "dominantColors": [
+      "Rust"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 3,
+    "silhouette": "Boxy",
+    "texture": "Corduroy",
+    "usageHistory": [
+      "2026-02-14T17:52:17.974Z",
+      "2026-02-16T17:52:17.974Z",
+      "2026-02-18T17:52:17.974Z",
+      "2026-04-08T17:52:17.974Z",
+      "2026-04-12T17:52:17.974Z",
+      "2026-05-26T17:52:17.974Z",
+      "2026-07-14T17:52:17.974Z",
+      "2026-07-15T17:52:17.974Z",
+      "2026-07-29T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "0b1026ed-cbcb-4587-b30d-f469beeb6970",
+    "name": "Oversized Cream Boots",
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "dominantColors": [
+      "Cream"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 8,
+    "silhouette": "Oversized",
+    "texture": "Leather",
+    "usageHistory": [
+      "2026-02-07T17:52:17.974Z",
+      "2026-04-09T17:52:17.974Z",
+      "2026-04-14T17:52:17.974Z",
+      "2026-05-04T17:52:17.974Z",
+      "2026-06-01T17:52:17.974Z",
+      "2026-07-17T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "2bd7192d-e645-446c-8594-e5a63b6b1349",
+    "name": "A-Line Tan Oxfords",
+    "category": "Footwear",
+    "subCategory": "Oxfords",
+    "dominantColors": [
+      "Tan",
+      "Beige"
+    ],
+    "formalityScore": 6,
+    "warmthRating": 9,
+    "silhouette": "A-Line",
+    "texture": "Knit",
+    "usageHistory": [
+      "2026-04-27T17:52:17.974Z",
+      "2026-05-06T17:52:17.974Z",
+      "2026-05-29T17:52:17.974Z",
+      "2026-06-26T17:52:17.974Z",
+      "2026-07-03T17:52:17.974Z",
+      "2026-07-09T17:52:17.974Z",
+      "2026-07-20T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "3be74284-2ea8-4f36-ac20-13deed0c74f7",
+    "name": "A-Line Denim Blue Loafers",
+    "category": "Footwear",
+    "subCategory": "Loafers",
+    "dominantColors": [
+      "Denim Blue",
+      "Navy"
+    ],
+    "formalityScore": 2,
+    "warmthRating": 6,
+    "silhouette": "A-Line",
+    "texture": "Suede",
+    "usageHistory": [
+      "2026-04-05T17:52:17.974Z"
+    ]
+  },
+  {
+    "id": "5c02c33d-d884-4c5c-a5b1-61c957086050",
+    "name": "A-Line White Heels",
+    "category": "Footwear",
+    "subCategory": "Heels",
+    "dominantColors": [
+      "White"
+    ],
+    "formalityScore": 9,
+    "warmthRating": 2,
+    "silhouette": "A-Line",
+    "texture": "Linen",
+    "usageHistory": [
+      "2026-06-06T17:52:17.974Z"
+    ]
+  }
+]

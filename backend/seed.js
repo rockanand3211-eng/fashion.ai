@@ -142,6 +142,42 @@ const products = [
     price: '₹15,499',
     img: 'https://images.unsplash.com/photo-1544022613-e87ca75a784a',
   },
+  {
+    title: 'Suede Penny Loafers',
+    category: 'Footwear',
+    desc: 'Premium Italian hand-crafted suede penny loafers with a comfortable leather lining.',
+    match: '95% Match',
+    theme: 'Old Money',
+    price: '₹7,999',
+    img: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=500',
+  },
+  {
+    title: 'Chelsea Leather Boots',
+    category: 'Footwear',
+    desc: 'Full-grain calfskin leather Chelsea boots in chestnut brown, featuring elastic side panels.',
+    match: '92% Match',
+    theme: 'Classic Sartorial',
+    price: '₹9,499',
+    img: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=500',
+  },
+  {
+    title: 'Gold Minimalist Watch',
+    category: 'Accessories',
+    desc: 'Ultra-thin 18k gold-plated minimalist wrist watch with a black leather strap.',
+    match: '96% Match',
+    theme: 'Quiet Luxury',
+    price: '₹14,999',
+    img: 'https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=500',
+  },
+  {
+    title: 'Tortoiseshell Acetate Sunglasses',
+    category: 'Accessories',
+    desc: 'Classic D-frame sunglasses in polished tortoiseshell acetate with polarized green lenses.',
+    match: '91% Match',
+    theme: 'Summer Estate',
+    price: '₹4,499',
+    img: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500',
+  },
 ];
 
 const seedDatabase = async () => {

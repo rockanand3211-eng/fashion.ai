@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { ShoppingBag } from 'lucide-react'
+import { ShoppingBag, Heart } from 'lucide-react'
+import { flyToElement } from '../utils/animation'
 
 export interface FashionProduct {
   id: number
@@ -20,25 +21,41 @@ interface ProductCardProps {
   item?: FashionProduct
   handleAddToBag?: (product: FashionProduct) => void
   onAddToBag?: (product: FashionProduct) => void
+  wishlist?: any[]
+  toggleWishlist?: (item: any) => void
 }
 
-export function ProductCard({ product, item, handleAddToBag, onAddToBag }: ProductCardProps) {
+export function ProductCard({ product, item, handleAddToBag, onAddToBag, wishlist = [], toggleWishlist }: ProductCardProps) {
   const activeItem = item || product
   if (!activeItem) return null
 
   const [imageLoaded, setImageLoaded] = useState(false)
   const [imageSrc, setImageSrc] = useState(activeItem.img)
 
-  const clickHandler = () => {
-    if (handleAddToBag) {
-      handleAddToBag(activeItem)
-    } else if (onAddToBag) {
-      onAddToBag(activeItem)
+  const isWishlisted = wishlist.some(w => w.id === activeItem.id)
+
+  const clickHandler = (e: React.MouseEvent<HTMLButtonElement>) => {
+    const cardElement = e.currentTarget.closest('.product-card-container');
+    const imgElement = cardElement?.querySelector('img');
+    const bagButton = document.getElementById('nav-bag-button');
+
+    const executeAdd = () => {
+      if (handleAddToBag) {
+        handleAddToBag(activeItem)
+      } else if (onAddToBag) {
+        onAddToBag(activeItem)
+      }
+    };
+
+    if (imgElement && bagButton) {
+      flyToElement(imgElement, bagButton, activeItem.img, executeAdd);
+    } else {
+      executeAdd();
     }
   }
 
   return (
-    <article className="group flex flex-col h-full">
+    <article className="product-card-container group flex flex-col h-full">
       <div className="bg-white/40 backdrop-blur-md border border-white/50 rounded-[2rem] p-4 shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-full font-sans">
         
         {/* Image Frame with rounded corners */}
@@ -63,7 +80,7 @@ export function ProductCard({ product, item, handleAddToBag, onAddToBag }: Produ
           />
 
           {/* Metric and Theme Badges */}
-          <div className="absolute left-3 right-3 top-3 flex flex-wrap gap-1.5">
+          <div className="absolute left-3 right-12 top-3 flex flex-wrap gap-1.5">
             <span className="inline-flex items-center rounded-full bg-emerald-50 text-emerald-800 px-3 py-1 text-[10px] font-semibold shadow-sm">
               {activeItem.match}
             </span>
@@ -73,6 +90,38 @@ export function ProductCard({ product, item, handleAddToBag, onAddToBag }: Produ
               </span>
             )}
           </div>
+
+          {toggleWishlist && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation()
+                const executeToggle = () => {
+                  if (toggleWishlist) {
+                    toggleWishlist(activeItem)
+                  }
+                };
+
+                if (!isWishlisted) {
+                  const cardElement = e.currentTarget.closest('.product-card-container');
+                  const imgElement = cardElement?.querySelector('img');
+                  const wishlistBtn = document.getElementById('nav-wishlist-button') || document.getElementById('mobile-nav-wishlist-button');
+                  
+                  if (imgElement && wishlistBtn) {
+                    flyToElement(imgElement, wishlistBtn, activeItem.img, executeToggle);
+                  } else {
+                    executeToggle();
+                  }
+                } else {
+                  executeToggle();
+                }
+              }}
+              className="absolute top-3 right-3 text-slate-400 hover:text-red-500 transition-colors cursor-pointer z-20 bg-white/80 backdrop-blur-sm p-1.5 rounded-full shadow-sm border border-slate-100"
+              aria-label={isWishlisted ? "Remove from wishlist" : "Add to wishlist"}
+            >
+              <Heart className={`h-4 w-4 transition-colors ${isWishlisted ? 'fill-[#ef4444] text-[#ef4444]' : 'text-slate-500'}`} />
+            </button>
+          )}
         </div>
 
         {/* Content Info */}

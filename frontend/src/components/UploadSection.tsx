@@ -1,4 +1,5 @@
 import { Camera, Sparkles, Upload } from 'lucide-react'
+import imageCompression from 'browser-image-compression'
 import {
   useCallback,
   useEffect,
@@ -10,24 +11,41 @@ import {
 
 type UploadPhase = 'idle' | 'preprocessing'
 
-const PREPROCESS_DURATION_MS = 1500
+// Post-compression pacing only — the compression step itself runs for
+// however long it actually takes, this just keeps the second (unrelated)
+// pipeline log from flashing by instantly.
+const POST_COMPRESSION_PACING_MS = 600
 
-const PREPROCESS_LOGS = [
-  'Compressing image payload to 420KB...',
-  'Optimizing canvas aspect ratio for body-coordinate matrix...',
-] as const
+const SECOND_LOG = 'Optimizing canvas aspect ratio for body-coordinate matrix...'
+
+const COMPRESSION_OPTIONS = {
+  maxSizeMB: 0.5,
+  maxWidthOrHeight: 1080,
+  useWebWorker: true,
+  fileType: 'image/webp',
+} as const
+
+function formatKB(bytes: number) {
+  return `${(bytes / 1024).toFixed(0)}KB`
+}
 
 interface UploadSectionProps {
-  onPreprocessComplete: () => void
+  /** Fires once pre-processing finishes. Receives the client-side-compressed
+   * file (falls back to the original file if compression fails). */
+  onPreprocessComplete: (file?: File) => void
   variant?: 'default' | 'luxury'
   /** Compact centered layout for lock card / modal */
   layout?: 'default' | 'embedded'
+  /** Locks file selection — e.g. while the caller's own network upload
+   * (which happens after onPreprocessComplete fires) is still in flight. */
+  disabled?: boolean
 }
 
 export function UploadSection({
   onPreprocessComplete,
   variant = 'default',
   layout = 'default',
+  disabled = false,
 }: UploadSectionProps) {
   const isLuxury = variant === 'luxury'
   const isEmbedded = layout === 'embedded'
@@ -36,37 +54,67 @@ export function UploadSection({
   const [previewUrl, setPreviewUrl] = useState<string | null>(null)
   const [activeLogIndex, setActiveLogIndex] = useState(0)
   const [visibleLogCount, setVisibleLogCount] = useState(0)
-
-  const beginPreprocessing = useCallback((file: File) => {
-    if (!file.type.startsWith('image/')) return
-
-    const objectUrl = URL.createObjectURL(file)
-    setPreviewUrl((previous) => {
-      if (previous) URL.revokeObjectURL(previous)
-      return objectUrl
-    })
-    setPhase('preprocessing')
-    setActiveLogIndex(0)
-    setVisibleLogCount(0)
-  }, [])
+  const [logs, setLogs] = useState<[string, string]>(['Compressing image payload...', SECOND_LOG])
+  const isMountedRef = useRef(true)
 
   useEffect(() => {
-    if (phase !== 'preprocessing') return
+    isMountedRef.current = true
+    return () => {
+      isMountedRef.current = false
+    }
+  }, [])
 
-    const logTimers = [
-      window.setTimeout(() => setVisibleLogCount(1), 120),
-      window.setTimeout(() => {
-        setActiveLogIndex(1)
-        setVisibleLogCount(2)
-      }, 720),
-      window.setTimeout(() => {
-        setPhase('idle')
-        onPreprocessComplete()
-      }, PREPROCESS_DURATION_MS),
-    ]
+  const sleep = (ms: number) => new Promise<void>((resolve) => window.setTimeout(resolve, ms))
 
-    return () => logTimers.forEach((id) => window.clearTimeout(id))
-  }, [phase, onPreprocessComplete])
+  const beginPreprocessing = useCallback(
+    async (file: File) => {
+      if (!file.type.startsWith('image/')) return
+
+      const objectUrl = URL.createObjectURL(file)
+      setPreviewUrl((previous) => {
+        if (previous) URL.revokeObjectURL(previous)
+        return objectUrl
+      })
+      setPhase('preprocessing')
+      setActiveLogIndex(0)
+      setVisibleLogCount(0)
+      setLogs([`Compressing image payload (${formatKB(file.size)})...`, SECOND_LOG])
+
+      await sleep(120)
+      if (!isMountedRef.current) return
+      setVisibleLogCount(1)
+
+      let outputFile: File = file
+      try {
+        outputFile = await imageCompression(file, COMPRESSION_OPTIONS)
+        const savingsPct = file.size > 0 ? (((file.size - outputFile.size) / file.size) * 100).toFixed(1) : '0.0'
+        // Validation/logging per spec: original vs. compressed size, visible
+        // in devtools during a real test upload.
+        console.log(
+          `[UploadSection] Client-side compression: ${formatKB(file.size)} -> ${formatKB(outputFile.size)} ` +
+            `(${savingsPct}% smaller, ${outputFile.type})`
+        )
+        if (isMountedRef.current) {
+          setLogs([`Compressed: ${formatKB(file.size)} -> ${formatKB(outputFile.size)} (${savingsPct}% smaller)`, SECOND_LOG])
+        }
+      } catch (err) {
+        console.error('[UploadSection] Client-side compression failed, using original file', err)
+        if (isMountedRef.current) {
+          setLogs(['Compression skipped — using original image', SECOND_LOG])
+        }
+      }
+
+      if (!isMountedRef.current) return
+      setActiveLogIndex(1)
+      setVisibleLogCount(2)
+
+      await sleep(POST_COMPRESSION_PACING_MS)
+      if (!isMountedRef.current) return
+      setPhase('idle')
+      onPreprocessComplete(outputFile)
+    },
+    [onPreprocessComplete]
+  )
 
   useEffect(() => {
     return () => {
@@ -76,17 +124,19 @@ export function UploadSection({
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0]
-    if (file) beginPreprocessing(file)
+    if (file && !disabled) void beginPreprocessing(file)
     event.target.value = ''
   }
 
   const handleDrop = (event: DragEvent<HTMLDivElement>) => {
     event.preventDefault()
+    if (disabled) return
     const file = event.dataTransfer.files?.[0]
-    if (file) beginPreprocessing(file)
+    if (file) void beginPreprocessing(file)
   }
 
   const isPreprocessing = phase === 'preprocessing'
+  const isBusy = isPreprocessing || disabled
 
   return (
     <section
@@ -105,7 +155,7 @@ export function UploadSection({
           <button
             type="button"
             onClick={() => inputRef.current?.click()}
-            disabled={isPreprocessing}
+            disabled={isBusy}
             className="flex shrink-0 items-center gap-2 rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition-all duration-300 ease-in-out hover:scale-[1.02] hover:bg-emerald-400 disabled:cursor-not-allowed disabled:opacity-60"
           >
             <Sparkles className="h-4 w-4" />
@@ -120,6 +170,7 @@ export function UploadSection({
         accept="image/jpeg,image/png,image/webp"
         className="sr-only"
         onChange={handleFileChange}
+        disabled={isBusy}
         aria-hidden
         tabIndex={-1}
       />
@@ -196,9 +247,9 @@ export function UploadSection({
                 Pre-processing
               </p>
               <ul className="space-y-1.5" aria-label="Pre-processing pipeline logs">
-                {PREPROCESS_LOGS.map((log, index) => (
+                {logs.map((log, index) => (
                   <li
-                    key={log}
+                    key={index}
                     className={`preprocess-log transition-all duration-500 ${
                       index < visibleLogCount
                         ? `translate-y-0 opacity-100 ${isLuxury ? 'text-[#64748B]' : 'text-slate-300'}`
@@ -232,7 +283,8 @@ export function UploadSection({
                   <button
                     type="button"
                     onClick={() => inputRef.current?.click()}
-                    className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#234233] px-5 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#1a3327] hover:scale-105"
+                    disabled={isBusy}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#234233] px-5 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#1a3327] hover:scale-105 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:scale-100"
                   >
                     <Upload className="h-3.5 w-3.5" />
                     <span>Choose File</span>
@@ -240,7 +292,8 @@ export function UploadSection({
                   <button
                     type="button"
                     onClick={() => inputRef.current?.click()}
-                    className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#234233]/25 bg-white px-5 py-2.5 text-xs font-semibold text-[#234233] shadow-sm transition-all hover:bg-[#234233]/5 hover:scale-105"
+                    disabled={isBusy}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#234233]/25 bg-white px-5 py-2.5 text-xs font-semibold text-[#234233] shadow-sm transition-all hover:bg-[#234233]/5 hover:scale-105 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:scale-100"
                   >
                     <Camera className="h-3.5 w-3.5" />
                     <span>Take Photo</span>
@@ -290,7 +343,8 @@ export function UploadSection({
                   <button
                     type="button"
                     onClick={() => inputRef.current?.click()}
-                    className={`inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-transparent px-5 py-2.5 font-sans text-sm font-semibold whitespace-nowrap transition-colors ${
+                    disabled={isBusy}
+                    className={`inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-transparent px-5 py-2.5 font-sans text-sm font-semibold whitespace-nowrap transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
                       isLuxury
                         ? 'bg-[#2C4A3F] text-white hover:bg-[#243d34]'
                         : 'bg-emerald-50 text-slate-950 hover:bg-emerald-400'
@@ -302,7 +356,8 @@ export function UploadSection({
                   <button
                     type="button"
                     onClick={() => inputRef.current?.click()}
-                    className={`inline-flex shrink-0 items-center justify-center gap-2 rounded-full border px-5 py-2.5 font-sans text-sm font-semibold whitespace-nowrap transition-colors ${
+                    disabled={isBusy}
+                    className={`inline-flex shrink-0 items-center justify-center gap-2 rounded-full border px-5 py-2.5 font-sans text-sm font-semibold whitespace-nowrap transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
                       isLuxury
                         ? 'border-[#2C4A3F] bg-white text-[#2C4A3F] hover:bg-[#2C4A3F]/5'
                         : 'border-slate-600 bg-slate-800 text-slate-300 hover:border-slate-500 hover:bg-slate-700 hover:text-white'

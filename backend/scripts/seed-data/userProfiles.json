@@ -1,0 +1,288 @@
+[
+  {
+    "id": "d5b804af-44bc-4eb0-b5e2-754df7a7e8c2",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "Sydney",
+      "country": "Australia",
+      "avgTempC": 18
+    },
+    "stylePreferences": [
+      "minimalist",
+      "quiet-luxury"
+    ]
+  },
+  {
+    "id": "97393c4a-60f8-4fd1-bb5c-6974332c41b5",
+    "bodySilhouette": "Athletic",
+    "skinUndertone": "Neutral",
+    "climateLocation": {
+      "city": "Mumbai",
+      "country": "India",
+      "avgTempC": 30
+    },
+    "stylePreferences": [
+      "bohemian",
+      "grunge"
+    ]
+  },
+  {
+    "id": "95a4dcee-4fd0-47b0-9339-e6314856deb0",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "Delhi",
+      "country": "India",
+      "avgTempC": 26
+    },
+    "stylePreferences": [
+      "bohemian",
+      "athleisure",
+      "old-money"
+    ]
+  },
+  {
+    "id": "20db2adc-b0c1-4624-8a4a-5c127a86a009",
+    "bodySilhouette": "Pear",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "London",
+      "country": "United Kingdom",
+      "avgTempC": 12
+    },
+    "stylePreferences": [
+      "formal-classic"
+    ]
+  },
+  {
+    "id": "3168b647-e317-4f40-8ae1-7f5469bae944",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "Toronto",
+      "country": "Canada",
+      "avgTempC": 9
+    },
+    "stylePreferences": [
+      "techwear"
+    ]
+  },
+  {
+    "id": "1d902488-f2b3-4361-963a-51e9099a108d",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "Delhi",
+      "country": "India",
+      "avgTempC": 26
+    },
+    "stylePreferences": [
+      "techwear",
+      "grunge",
+      "minimalist"
+    ]
+  },
+  {
+    "id": "13a26286-9d7f-4626-aee5-8390c8f27840",
+    "bodySilhouette": "Rectangle",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "Bengaluru",
+      "country": "India",
+      "avgTempC": 24
+    },
+    "stylePreferences": [
+      "bohemian",
+      "athleisure"
+    ]
+  },
+  {
+    "id": "4d4a1648-22b7-414e-9cc4-933e45db3699",
+    "bodySilhouette": "Rectangle",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "London",
+      "country": "United Kingdom",
+      "avgTempC": 12
+    },
+    "stylePreferences": [
+      "grunge",
+      "minimalist"
+    ]
+  },
+  {
+    "id": "2c5440cc-324f-4806-9bb5-3ae632195501",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Neutral",
+    "climateLocation": {
+      "city": "New York",
+      "country": "USA",
+      "avgTempC": 14
+    },
+    "stylePreferences": [
+      "techwear",
+      "quiet-luxury",
+      "athleisure"
+    ]
+  },
+  {
+    "id": "92f713a7-3de4-4bcb-a3a3-01dee2b713cb",
+    "bodySilhouette": "Pear",
+    "skinUndertone": "Neutral",
+    "climateLocation": {
+      "city": "Bengaluru",
+      "country": "India",
+      "avgTempC": 24
+    },
+    "stylePreferences": [
+      "athleisure",
+      "quiet-luxury",
+      "old-money"
+    ]
+  },
+  {
+    "id": "2bbfffcc-fc93-4e2a-8c06-26de6b0c9837",
+    "bodySilhouette": "Rectangle",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "Delhi",
+      "country": "India",
+      "avgTempC": 26
+    },
+    "stylePreferences": [
+      "old-money",
+      "streetwear",
+      "minimalist"
+    ]
+  },
+  {
+    "id": "d4ca026a-0ea8-401b-a4c6-dd192dbf7776",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Neutral",
+    "climateLocation": {
+      "city": "Toronto",
+      "country": "Canada",
+      "avgTempC": 9
+    },
+    "stylePreferences": [
+      "streetwear",
+      "bohemian",
+      "quiet-luxury"
+    ]
+  },
+  {
+    "id": "b69b02a7-8bf0-4063-bfd8-5e24a8aa2a7a",
+    "bodySilhouette": "Pear",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "London",
+      "country": "United Kingdom",
+      "avgTempC": 12
+    },
+    "stylePreferences": [
+      "minimalist"
+    ]
+  },
+  {
+    "id": "7a1fb316-7663-4ac4-8051-e401f84939e7",
+    "bodySilhouette": "Pear",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "Delhi",
+      "country": "India",
+      "avgTempC": 26
+    },
+    "stylePreferences": [
+      "minimalist",
+      "streetwear",
+      "techwear"
+    ]
+  },
+  {
+    "id": "48e5c071-ff3a-47c1-98c0-ea8dac2a511d",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "Toronto",
+      "country": "Canada",
+      "avgTempC": 9
+    },
+    "stylePreferences": [
+      "quiet-luxury",
+      "techwear",
+      "preppy"
+    ]
+  },
+  {
+    "id": "6d9a2b60-9f82-456a-83ef-de045846ad0a",
+    "bodySilhouette": "Athletic",
+    "skinUndertone": "Warm",
+    "climateLocation": {
+      "city": "Toronto",
+      "country": "Canada",
+      "avgTempC": 9
+    },
+    "stylePreferences": [
+      "streetwear",
+      "grunge",
+      "techwear"
+    ]
+  },
+  {
+    "id": "5d13efd2-3ba7-4c91-84fc-16776ff0a1a4",
+    "bodySilhouette": "Athletic",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "Bengaluru",
+      "country": "India",
+      "avgTempC": 24
+    },
+    "stylePreferences": [
+      "minimalist"
+    ]
+  },
+  {
+    "id": "dfc7e5b9-e31a-4000-890f-1f6dcfed15e0",
+    "bodySilhouette": "Hourglass",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "Toronto",
+      "country": "Canada",
+      "avgTempC": 9
+    },
+    "stylePreferences": [
+      "quiet-luxury",
+      "techwear",
+      "minimalist"
+    ]
+  },
+  {
+    "id": "48b2620f-2233-46dc-b9cc-452f558124e8",
+    "bodySilhouette": "Athletic",
+    "skinUndertone": "Neutral",
+    "climateLocation": {
+      "city": "Toronto",
+      "country": "Canada",
+      "avgTempC": 9
+    },
+    "stylePreferences": [
+      "old-money",
+      "grunge",
+      "athleisure"
+    ]
+  },
+  {
+    "id": "a91ec127-6d84-4a0f-995f-0081ac29ac35",
+    "bodySilhouette": "Inverted Triangle",
+    "skinUndertone": "Cool",
+    "climateLocation": {
+      "city": "Delhi",
+      "country": "India",
+      "avgTempC": 26
+    },
+    "stylePreferences": [
+      "minimalist"
+    ]
+  }
+]
